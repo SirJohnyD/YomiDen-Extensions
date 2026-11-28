@@ -1,32 +1,32 @@
 # YDN catalog report
 
-Generated at 2026-11-28T07:49:12Z
+Generated at 2026-11-28T20:02:01Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1701 | 0 | 1701 |
+| keiyoushi | 1719 | 0 | 1719 |
 | lnreader | 0 | 374 | 374 |
 | lncrawl | 5 | 19 | 24 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 135 | 0 | 135 |
+| felipegfa | 136 | 0 | 136 |
 | shosetsu | 0 | 98 | 98 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1853 | 491 | 2344 |
+| **all** | 1872 | 491 | 2363 |
 
 Flagged `needsReview`: 4 (see dedupe-review.md)
 
 - lncrawl generated plugins: 46
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 400
 - template crawlers skipped by the generator: 82
-- NOTE: 1701 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1719 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 
-## Skipped by de-dup (1273)
+## Skipped by de-dup (1272)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -423,7 +423,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.en.manhwacomics | Manhwa Comics | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.manhwaden | ManhwaDen | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.manhwalike | Manhwalike | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.en.manhwanex | ManhwaNex | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.manhwaread | ManhwaRead | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.manhwareads | Manhwa Reads | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.manhwatoon | Manhwa Toon | package, source ID or site and language already covered |
