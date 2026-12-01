@@ -3,7 +3,7 @@
  "lncrawl": {
   "repo": "https://github.com/lncrawl/lightnovel-crawler.git",
   "branch": "dev",
-  "commit": "59b0382d51927953aa8120c5de62dab23ce3f731",
+  "commit": "8d7cdd15585431777fb2ab44f02d8633962819ac",
   "indexVersion": 1785764141,
   "crawlers": 446
  },

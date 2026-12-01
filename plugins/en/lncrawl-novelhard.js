@@ -1,4 +1,4 @@
-/* YomiDen plugin generated from lightnovel-crawler (GPL-3.0): sources/en/n/novelhard.py @ 59b0382d5192
+/* YomiDen plugin generated from lightnovel-crawler (GPL-3.0): sources/en/n/novelhard.py @ 8d7cdd155854
  * template: WordpressTemplate -> madara. Do not edit; regenerate with ydn/tools/lncrawl-gen. */
 var cheerio = require("cheerio");
 var fetchLib = require("@libs/fetch");
@@ -327,7 +327,7 @@ var CONFIG = {
   "badTagText": {},
   "lncrawl": {
     "file": "sources/en/n/novelhard.py",
-    "commit": "59b0382d51927953aa8120c5de62dab23ce3f731",
+    "commit": "8d7cdd15585431777fb2ab44f02d8633962819ac",
     "template": "WordpressTemplate",
     "customized": []
   }
