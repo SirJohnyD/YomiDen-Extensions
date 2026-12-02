@@ -1,5 +1,5 @@
 {
- "commit": "8626aea9536d61da3f30bbe68b943317dfb4feb2",
+ "commit": "c8b199dde53e66aa490046a37d6636bd4a5142e9",
  "plugins": {
   "1stkissnovel": {
    "upstreamSha256": "318f7530713825bc8861eab68d80432d96389880b70f5de653c0f65c3001c3a8",
@@ -562,9 +562,9 @@
    "version": "2.4.1"
   },
   "hangulplanet": {
-   "upstreamSha256": "c287fc467a4347a1428f8a7c89d8c46515d96b601d417c66aa655b20691fafe2",
+   "upstreamSha256": "a3669aa7b9bb0d84a71ad03b4867111e4160d650595a665a422eeccf6629b102",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/HangulPlanet.js",
-   "version": "2.3.1"
+   "version": "2.4.0"
   },
   "harkeneliwood": {
    "upstreamSha256": "0b27c3519586ea96b927b2920f47132217c1d0aad58cd1c15d129418489d3917",
@@ -907,9 +907,9 @@
    "version": "2.4.1"
   },
   "meionovel": {
-   "upstreamSha256": "e02d82f67d81ef81f5f000b3a271a2aa9bf21cfc3846034d6d62223957ccf3ba",
-   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/indonesian/MeioNovel[madara].js",
-   "version": "2.4.2"
+   "upstreamSha256": "6680150643f574c4ceec66fc48e365912bf59218f51c0f1ddfdcafb28d8ad406",
+   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/indonesian/meionovel.js",
+   "version": "3.0.0"
   },
   "meownovel": {
    "upstreamSha256": "6d8d4bab0bae3cbf507be9b8e23ffaf651bd910da06e583ec24a887b8a7b36b4",
