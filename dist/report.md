@@ -1,32 +1,32 @@
 # YDN catalog report
 
-Generated at 2026-12-02T02:29:13Z
+Generated at 2026-12-03T07:20:27Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1725 | 0 | 1725 |
+| keiyoushi | 1727 | 0 | 1727 |
 | lnreader | 0 | 374 | 374 |
 | lncrawl | 5 | 19 | 24 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 136 | 0 | 136 |
+| felipegfa | 135 | 0 | 135 |
 | shosetsu | 0 | 98 | 98 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1878 | 491 | 2369 |
+| **all** | 1879 | 491 | 2370 |
 
 Flagged `needsReview`: 4 (see dedupe-review.md)
 
 - lncrawl generated plugins: 46
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 400
 - template crawlers skipped by the generator: 82
-- NOTE: 1725 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1727 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 
-## Skipped by de-dup (1272)
+## Skipped by de-dup (1273)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -1160,6 +1160,7 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.uk.mangainua | MangaInUa | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.uk.pureskill | Mangarama | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.uk.zenko | Zenko | package, source ID or site and language already covered |
+| felipegfa | eu.kanade.tachiyomi.extension.vi.ariverse | Ariverse | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.vi.cuutruyen | CuuTruyen | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.vi.cuutruyenmoe | CuuTruyen (unoriginal) | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.vi.damconuong | DamCoNuong | package, source ID or site and language already covered |
