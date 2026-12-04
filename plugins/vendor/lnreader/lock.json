@@ -1,5 +1,5 @@
 {
- "commit": "c8b199dde53e66aa490046a37d6636bd4a5142e9",
+ "commit": "19d15eb75fb99a02ac70459fe6aedd8dff63ff30",
  "plugins": {
   "1stkissnovel": {
    "upstreamSha256": "318f7530713825bc8861eab68d80432d96389880b70f5de653c0f65c3001c3a8",
@@ -22,9 +22,9 @@
    "version": "2.4.1"
   },
   "DDL.com": {
-   "upstreamSha256": "e02f55c0011da79ddf99e67bffc4bd2d1238976d2388e59588cdaad23d8c3bb6",
-   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/divinedaolibrary.js",
-   "version": "1.1.2"
+   "upstreamSha256": "41f1b6a982d508a6bc16fbcae989862c3ebfd58f94803fc5275ea6e139cc1bf5",
+   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/DivineDaoLibrary[fictioneer].js",
+   "version": "1.3.0"
   },
   "FWK.US": {
    "upstreamSha256": "85ff05382f334b4489e6666b87a2f3f0cf45dda6c826975f4c8ba7ca3ea53ad1",
@@ -257,9 +257,9 @@
    "version": "1.0.2"
   },
   "bloodcoretl": {
-   "upstreamSha256": "5aad2c8fb726112067a1e581211e760061a8b407e687a18ab4ce59eddac87a66",
+   "upstreamSha256": "7cf5aee541b589fd77cc1f38e221981b7ac8521e1138933c17624a8d3eecd5f7",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/bloodcoretl.js",
-   "version": "1.0.1"
+   "version": "1.0.2"
   },
   "blumeverse": {
    "upstreamSha256": "ae03961f4046744eae7f6946e16f40fb53daa1e172fd843ef3f86d66f3c6e850",
@@ -277,9 +277,9 @@
    "version": "1.0.1"
   },
   "boonnovel": {
-   "upstreamSha256": "5e5d127d9671e610b4202cc8db072eb246d638c049e7069014f5c5d1d143a6d3",
+   "upstreamSha256": "47234fd65df3c4cc354fb7bf3a7890877835d6e3715e184a4b339c78f24d6edb",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/boonnovel.js",
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   "borntobenovel": {
    "upstreamSha256": "0b111c0ad8abca60ea73a3f53d94817600dc5609906eac8a1b01a69292c9c676",
@@ -572,9 +572,9 @@
    "version": "1.0.4"
   },
   "hennoveltranslations": {
-   "upstreamSha256": "8ada2d5d8354fd8c83eff192ce14ec5b2efe7fae7f89a84b9286c04245af1aa7",
+   "upstreamSha256": "2f120a1e3d5b3336593b964e06e42bf5870ff024d09e171728578dd5fe7c0b18",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/hennoveltranslations.js",
-   "version": "1.0.2"
+   "version": "1.0.4"
   },
   "hexnovels": {
    "upstreamSha256": "841ffc07c55ff1fe467e4cbafb8976d6320e927b3287f0e9c3a9d11e82001a7a",
@@ -1042,9 +1042,9 @@
    "version": "1.0.0"
   },
   "nightjarreads": {
-   "upstreamSha256": "988a04fc48e81604bf6d8dd40e4aeddd758a23ddcb7d38e29b2baadff6258f9a",
+   "upstreamSha256": "9aa21195572147de6451b9a39d023d99f7ff1ae7e157d3af0e092490ec097e9d",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/nightjarreads.js",
-   "version": "1.0.0"
+   "version": "1.0.1"
   },
   "nitromanga": {
    "upstreamSha256": "e8d1a13eedad77ba704bf4f53dce4e49d3f43a34db91730f0b080ad894456cc8",
@@ -1417,14 +1417,14 @@
    "version": "1.0.2"
   },
   "ranobes": {
-   "upstreamSha256": "209ab7cad1bf39c87df70e5493039b7f6f6c06d1c8e5d148cd8371a802e38b36",
+   "upstreamSha256": "cde05a10ca6fafc65626d3581dc6851bc32b9b9d7d74518767f5e51e85732a7a",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/Ranobes[ranobes].js",
-   "version": "2.0.3"
+   "version": "2.0.4"
   },
   "ranobes-ru": {
-   "upstreamSha256": "60d32e9c05d0bd60f479b305c7749642f00fc38de72e4d4cdfe7c07cb01e2468",
+   "upstreamSha256": "b6355f0b0db76b902215b5caa6d0eac9c624e54c6ffdaeb5e3e2f78b02d776e1",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/russian/Ranobes(RU)[ranobes].js",
-   "version": "2.0.3"
+   "version": "2.0.4"
   },
   "ranovel": {
    "upstreamSha256": "a0e66694b4113f2bcad2307f9fdb8892f1b0ca92b26f990dd78e93369bb949f8",
@@ -1507,9 +1507,9 @@
    "version": "2.4.1"
   },
   "royalroad": {
-   "upstreamSha256": "46ef0eb65bcbf4bae381db181f24141f79d1b61d411ab9a5fff35730baaad5ec",
+   "upstreamSha256": "2cfd37d857de9a0e9c70779734e43a3dc2b11c0ea5e49da044dd08b84a516107",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/royalroad.js",
-   "version": "2.3.4"
+   "version": "2.3.5"
   },
   "rpgnovels": {
    "upstreamSha256": "1c223b3cb833fdb47bf32956b0f5602b034ce2730aee206b552dd32f0828717c",
