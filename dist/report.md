@@ -1,32 +1,32 @@
 # YDN catalog report
 
-Generated at 2026-12-03T07:20:27Z
+Generated at 2026-12-04T07:56:21Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1727 | 0 | 1727 |
+| keiyoushi | 1729 | 0 | 1729 |
 | lnreader | 0 | 374 | 374 |
 | lncrawl | 5 | 19 | 24 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 135 | 0 | 135 |
+| felipegfa | 134 | 0 | 134 |
 | shosetsu | 0 | 98 | 98 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1879 | 491 | 2370 |
+| **all** | 1880 | 491 | 2371 |
 
 Flagged `needsReview`: 4 (see dedupe-review.md)
 
 - lncrawl generated plugins: 46
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 400
 - template crawlers skipped by the generator: 82
-- NOTE: 1727 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1729 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 
-## Skipped by de-dup (1273)
+## Skipped by de-dup (1274)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -762,6 +762,7 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.id.pornhwa18 | Pornhwa18 | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.pramramadhan | Pramramadhan | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.riztranslation | Riztranslation | package, source ID or site and language already covered |
+| felipegfa | eu.kanade.tachiyomi.extension.id.roseveil | Roseveil | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.ryukomik | Ryukomik | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.sasangeyou | Sasangeyou | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.sektedoujin | Sekte Doujin | package, source ID or site and language already covered |
