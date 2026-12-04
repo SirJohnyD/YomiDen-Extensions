@@ -1,19 +1,19 @@
 # YDN catalog report
 
-Generated at 2026-12-04T07:56:21Z
+Generated at 2026-12-04T20:51:07Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1729 | 0 | 1729 |
+| keiyoushi | 1724 | 0 | 1724 |
 | lnreader | 0 | 374 | 374 |
 | lncrawl | 5 | 19 | 24 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 134 | 0 | 134 |
+| felipegfa | 139 | 0 | 139 |
 | shosetsu | 0 | 98 | 98 |
 | paperback | 1 | 0 | 1 |
 | **all** | 1880 | 491 | 2371 |
@@ -23,10 +23,10 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 - lncrawl generated plugins: 46
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 400
 - template crawlers skipped by the generator: 82
-- NOTE: 1729 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1724 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 
-## Skipped by de-dup (1274)
+## Skipped by de-dup (1269)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -558,7 +558,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.en.yaoihub | Yaoihub | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.yaoiscan | YaoiScan | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.zazamanga | Zazamanga | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.en.zinmanga | Zinmanga | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.zinmanganet | Zinmanga.net | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.es.akaya | AKAYA | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.es.anzmanga | AnzManga | package, source ID or site and language already covered |
@@ -698,7 +697,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.fr.solarisscans | Solaris Scans | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.fr.sushiscan | Sushi-Scan | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.fr.toonfr | Toon FR | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.fr.twatt | Twatt | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.Luvyaa | Luvyaa | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.aarlas | Aarlas | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.ainzscansid | Ainz Scans ID | package, source ID or site and language already covered |
@@ -740,7 +738,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.id.lumoskomik | LumosKomik | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.maidmanga | Maid - Manga | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.mangacan | Manga Can | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.id.mangakuri | Mangakuri | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.mangalay | Mangalay | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.mangasusu | Mangasusu | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.mangatale | Ikiru | package, source ID or site and language already covered |
@@ -1006,7 +1003,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.pt.shiraiscans | Shirai Scans | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.spectralscan | Nexus Toons | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.sssscanlator | Yomu Comics | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.pt.starlightscan | Starlight Scan | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.taimumangas | TaimuMangas | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.taiyo | Taiyō | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.tankouhentai | Tankou Hentai | package, source ID or site and language already covered |
@@ -1237,7 +1233,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.zh.dongmanmanhua | Dongman Manhua | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.zh.dumanwu | Dumanwu | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.zh.eighteenmanhua | 18Manhua | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.zh.favcomic | FavComic | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.zh.guazimanhua | Guazimanhua | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.zh.hanabimanga | HanabiManga | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.zh.hanime1 | Hanime1 | package, source ID or site and language already covered |
