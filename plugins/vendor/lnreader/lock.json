@@ -1,5 +1,5 @@
 {
- "commit": "19d15eb75fb99a02ac70459fe6aedd8dff63ff30",
+ "commit": "9bc107d83b4eda8e3ebd8ad2cd98d516cb58a633",
  "plugins": {
   "1stkissnovel": {
    "upstreamSha256": "318f7530713825bc8861eab68d80432d96389880b70f5de653c0f65c3001c3a8",
@@ -397,9 +397,9 @@
    "version": "1.1.13"
   },
   "dragonholic": {
-   "upstreamSha256": "af22ef6f8850d81ffc0c118214f43638e884b142ed46ce9e88a94d6d53fa5f8d",
+   "upstreamSha256": "dee10385c8357e36c225ace684c056dc5244390396902d368f52c490aac49be9",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/dragonholic.js",
-   "version": "3.0.1"
+   "version": "3.1.0"
   },
   "dragontea": {
    "upstreamSha256": "6b7127aaaf62e48b71cf63be87acb70008081e205c391f264968b3dbed0c7bed",
@@ -617,9 +617,9 @@
    "version": "1.0.1"
   },
   "indratranslations": {
-   "upstreamSha256": "42527e3009076fdcdc17380780a5802bc911a2ad7e49be91a1b1424da6accf2f",
+   "upstreamSha256": "20e245ce83c1ebe2842a5a3d2e8065a50e5d3fad1af5c77515b75f8ecb0779bd",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/indraTranslations.js",
-   "version": "1.3.1"
+   "version": "1.4.0"
   },
   "inkitt": {
    "upstreamSha256": "a050d05aa3bcf361837656cd522a991d0e279d15a0fed21bbb2b23a57c508fed",
@@ -1162,9 +1162,9 @@
    "version": "1.0.9"
   },
   "noveldex": {
-   "upstreamSha256": "bb40ecd952cd278db2c57c22a73119de39e7713ea3460d8049b00090bd2f52c5",
+   "upstreamSha256": "8ee4ab97a4cd66dc6443fa0dad8d331d3798649bae98131b5df78de0091137b1",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/noveldex.js",
-   "version": "1.0.2"
+   "version": "1.1.0"
   },
   "novelfire": {
    "upstreamSha256": "48588ec90c04a3a86f9173795da2dd7570885b28b09b2513acaba2be1fda4235",
@@ -1370,6 +1370,11 @@
    "upstreamSha256": "61695069466e730fa11424937c10cf0421ee40bb86a9db6e3b4d745cb1ef9599",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/pinkmuffintl.js",
    "version": "1.0.1"
+  },
+  "primodialtranslation": {
+   "upstreamSha256": "a76570dba326d3913ed07b3596e84abebd03a0a922fb6ed3af1f282cca79a7bf",
+   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/PrimodialTranslation[lightnovelwp].js",
+   "version": "1.1.13"
   },
   "prizmatranslation": {
    "upstreamSha256": "93beffc08c2ba584a4ff9c1ef3e0a12a90143f191878af155702e87dcbb4fc1b",
@@ -1767,9 +1772,9 @@
    "version": "1.0.2"
   },
   "wetriedtls": {
-   "upstreamSha256": "98037da6d6e3a3281d75c94df384407e8a6cd0e63e49edcff81756beb6f2533f",
+   "upstreamSha256": "8f7a9894d29b6c53af67c749933f2cdf1a37e2977be12541d8841126efa7a38a",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/wetriedtls.js",
-   "version": "1.0.6"
+   "version": "1.1.0"
   },
   "wetruyen": {
    "upstreamSha256": "fd8b6ada2eb24995065606a77da2a795a8585b74061d674e618c082c0f1b4455",
