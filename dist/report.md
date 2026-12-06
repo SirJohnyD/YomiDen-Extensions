@@ -1,12 +1,12 @@
 # YDN catalog report
 
-Generated at 2026-12-06T07:33:07Z
+Generated at 2026-12-06T20:30:59Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1724 | 0 | 1724 |
+| keiyoushi | 1726 | 0 | 1726 |
 | lnreader | 0 | 375 | 375 |
 | lncrawl | 5 | 19 | 24 |
 | littlesurvival | 3 | 0 | 3 |
@@ -16,14 +16,14 @@ Generated at 2026-12-06T07:33:07Z
 | felipegfa | 139 | 0 | 139 |
 | shosetsu | 0 | 98 | 98 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1880 | 492 | 2372 |
+| **all** | 1882 | 492 | 2374 |
 
 Flagged `needsReview`: 4 (see dedupe-review.md)
 
 - lncrawl generated plugins: 46
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 400
 - template crawlers skipped by the generator: 82
-- NOTE: 1724 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1726 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 
 ## Skipped by de-dup (1269)
