@@ -1,32 +1,33 @@
 # YDN catalog report
 
-Generated at 2026-12-06T20:30:59Z
+Generated at 2026-12-07T08:11:06Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1726 | 0 | 1726 |
-| lnreader | 0 | 375 | 375 |
-| lncrawl | 5 | 19 | 24 |
+| keiyoushi | 1727 | 0 | 1727 |
+| lnreader | 0 | 384 | 384 |
+| lncrawl | 5 | 18 | 23 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 139 | 0 | 139 |
-| shosetsu | 0 | 98 | 98 |
+| felipegfa | 138 | 0 | 138 |
+| shosetsu | 0 | 96 | 96 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1882 | 492 | 2374 |
+| **all** | 1882 | 498 | 2380 |
 
 Flagged `needsReview`: 4 (see dedupe-review.md)
 
 - lncrawl generated plugins: 46
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 400
 - template crawlers skipped by the generator: 82
-- NOTE: 1726 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1727 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
+- NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/2af379c847186ba208c87d495eda1ab3e70b05e8/index.min.json failed: HTTP Error 404: Not Found)
 
-## Skipped by de-dup (1269)
+## Skipped by de-dup (1271)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -994,6 +995,7 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.pt.plumacomics | Pluma Comics | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.pointzerotoons | Point Zero Toons | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.portalyaoi | Portal Yaoi | package, source ID or site and language already covered |
+| felipegfa | eu.kanade.tachiyomi.extension.pt.randomscan | Lura Toon | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.remangas | NoxManga | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.revistasequadrinhos | Revistas e Quadrinhos | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.rfdragonscan | RF Dragon Scan | package, source ID or site and language already covered |
@@ -1279,6 +1281,7 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | lncrawl | lncrawl-allnovelfull | All Novel Full | same domain as lnreader: AllNovelFull |
 | lncrawl | lncrawl-centralnovel | Central Novel | same domain as lnreader: Central Novel |
 | lncrawl | lncrawl-coffeemanga | Coffee Manga | override skip: Dead |
+| lncrawl | lncrawl-dobytranslations | dobytranslations.com | same domain as lnreader: Doby Translations |
 | lncrawl | lncrawl-duskblossoms | Dusk Blossoms | same domain as lnreader: Dusk Blossoms |
 | lncrawl | lncrawl-hiraethtranslation | Hiraeth Translation | same domain as lnreader: Hiraeth Translation |
 | lncrawl | lncrawl-illusia | illusia.com.br | same domain as lnreader: Illusia |
