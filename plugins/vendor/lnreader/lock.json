@@ -1,5 +1,5 @@
 {
- "commit": "c3ab4adf4e22e7f2c00554f80c5ee5dd1cd5d992",
+ "commit": "8b9f745b35eaac6c5592c87a0097bd197a3a7544",
  "plugins": {
   "1stkissnovel": {
    "upstreamSha256": "318f7530713825bc8861eab68d80432d96389880b70f5de653c0f65c3001c3a8",
@@ -37,9 +37,9 @@
    "version": "2.4.0"
   },
   "FuckNovelpia": {
-   "upstreamSha256": "01b1f01972aacee9091510a46d090945da3fcb1dc9ed96f284f8215eba2ad5e9",
+   "upstreamSha256": "ad030cf856f3f07215bd95e9a6dfd0d832db1d6ea6fa59e62168bdb68c4902e6",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/fucknovelpia.js",
-   "version": "1.1.5"
+   "version": "1.1.6"
   },
   "HasuTL": {
    "upstreamSha256": "5dc757580271026bbbb1a84ddec85e0a5fcc2df74e0f147b71a818381ee615b9",
