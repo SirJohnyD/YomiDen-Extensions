@@ -1,19 +1,19 @@
 # YDN catalog report
 
-Generated at 2026-12-08T02:00:13Z
+Generated at 2026-12-08T18:26:00Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1727 | 0 | 1727 |
+| keiyoushi | 1726 | 0 | 1726 |
 | lnreader | 0 | 385 | 385 |
 | lncrawl | 5 | 18 | 23 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 138 | 0 | 138 |
+| felipegfa | 139 | 0 | 139 |
 | shosetsu | 0 | 96 | 96 |
 | paperback | 1 | 0 | 1 |
 | **all** | 1882 | 499 | 2381 |
@@ -23,11 +23,11 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 - lncrawl generated plugins: 46
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 400
 - template crawlers skipped by the generator: 82
-- NOTE: 1727 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1726 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
-- NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/2af379c847186ba208c87d495eda1ab3e70b05e8/index.min.json failed: HTTP Error 404: Not Found)
+- NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/b7cb3171aeb6473884f03f2b5dabbd63691dbf44/index.min.json failed: HTTP Error 404: Not Found)
 
-## Skipped by de-dup (1271)
+## Skipped by de-dup (1270)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -550,7 +550,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.en.webtoonxyz | WebtoonXYZ | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.weebcentral | Weeb Central | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.writerscans | Writer Scans | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.en.wuxiaworld | WuxiaWorld | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.xlecx | XlecX | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.xomanga | XoManga | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.xoxocomics | XOXO Comics | package, source ID or site and language already covered |
