@@ -1,5 +1,5 @@
 {
- "commit": "5a1ea418f0ccd2bb120908853c90e1173d07589f",
+ "commit": "c3ab4adf4e22e7f2c00554f80c5ee5dd1cd5d992",
  "plugins": {
   "1stkissnovel": {
    "upstreamSha256": "318f7530713825bc8861eab68d80432d96389880b70f5de653c0f65c3001c3a8",
@@ -32,9 +32,9 @@
    "version": "4.0.0"
   },
   "FWN.com": {
-   "upstreamSha256": "977294c78ad479beb054914cc2606e1dfd7dc752d8e6c8a403960be0eb702414",
+   "upstreamSha256": "8ede8365b67c6d448a16172907c2fd610313ae195ae3e1d4fa0fb2ee2b78322b",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/FreeWebNovel[readnovelfull].js",
-   "version": "2.3.10"
+   "version": "2.4.0"
   },
   "FuckNovelpia": {
    "upstreamSha256": "01b1f01972aacee9091510a46d090945da3fcb1dc9ed96f284f8215eba2ad5e9",
@@ -122,9 +122,9 @@
    "version": "3.1.0"
   },
   "allnovel": {
-   "upstreamSha256": "c03c6dbb281d42a9aee0e9181d1e8eb465c83bc4545be8d202521c463c213b3a",
+   "upstreamSha256": "90d399bba615aac56c6d86ab75dedf78552a83da11d66277191dcc9b07cb82b2",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/AllNovel[readnovelfull].js",
-   "version": "2.3.6"
+   "version": "2.4.0"
   },
   "allnovelread": {
    "upstreamSha256": "92f39b6937367970559f55a2e8451d53a592cf86b176232e418220e48c240178",
@@ -132,9 +132,9 @@
    "version": "1.1.13"
   },
   "anf.net": {
-   "upstreamSha256": "8046c1a6ab98f1ae92fc76aa9697f7786c64fda56b407fe0a18325e7bcd086e5",
+   "upstreamSha256": "136eb4ed8bf3e5ced1ba673f99096d1110bfd31b77152feccc0b1b97c4c86f84",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/AllNovelFull[readnovelfull].js",
-   "version": "2.3.5"
+   "version": "2.4.0"
   },
   "animeanyway": {
    "upstreamSha256": "9300e49c1a5a59f29cf8f094d3335d2f3ecf6791c9a68991545e98ef19eb6873",
@@ -304,6 +304,11 @@
   "bronstl": {
    "upstreamSha256": "28a5f3f264b972bbc546835627a455257f027f70e7de3cee388ab80e2cae57d4",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/bronstl.js",
+   "version": "1.0.1"
+  },
+  "bunkobon": {
+   "upstreamSha256": "a8b03e1020bed11bd05948351b8fec9c622f7ac6f2a45c282e5790ef3be8d3bf",
+   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/bunkobon.js",
    "version": "1.0.1"
   },
   "cclawtranslations": {
@@ -757,9 +762,9 @@
    "version": "1.0.1"
   },
   "libread": {
-   "upstreamSha256": "d72bbec1fe259c8eaae32412bd1e1f208759499de07900dc16e9022886297cac",
+   "upstreamSha256": "61e3712f1cff467aa5ed63c2aee67b27be1c3d344428c6d7ea20b68456b11afb",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/LibRead[readnovelfull].js",
-   "version": "2.3.7"
+   "version": "2.4.0"
   },
   "lightnovel.vn": {
    "upstreamSha256": "018a703bd1f3a9128d5d51e9940ae8ac226bd674c1a70e8a721e6b63565b4d48",
@@ -787,9 +792,9 @@
    "version": "1.1.13"
   },
   "lightnovelplus": {
-   "upstreamSha256": "75b4be4ecca54fdf5b43a5452306e149e76bb52390fd935e53e4f38908a2fe0c",
+   "upstreamSha256": "c782e1204f994f8d62a587005c17e970feb577508ed07ea75ed463fa4cfeac4b",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/LightNovelPlus[readnovelfull].js",
-   "version": "2.3.4"
+   "version": "2.4.0"
   },
   "lightnovelpubvip": {
    "upstreamSha256": "2ab51f1c3b7c1349d87a4b88eab317aa27d5b26332df34b33b3f1369ed8b3b54",
@@ -1197,9 +1202,9 @@
    "version": "1.0.3"
   },
   "novelfull": {
-   "upstreamSha256": "34493d590208c3a01b25cff8e38a45f19e1474e6548c8c934f15b8c20c8280d1",
+   "upstreamSha256": "828e530426bc6195445597f858c8befea379ab37dab5505bbd295ea36cd8e25b",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NovelFull[readnovelfull].js",
-   "version": "2.3.4"
+   "version": "2.4.0"
   },
   "novelhall": {
    "upstreamSha256": "a446505e0c6a9748815408d40bdf0e6a82992ddc0c09ea1aaeb85d394b9aeb64",
@@ -1277,9 +1282,9 @@
    "version": "1.0.5"
   },
   "novelping": {
-   "upstreamSha256": "689daa0e686622112b6bc2fb7d321cc39fbdfe15364e2b33456c952b54957b54",
+   "upstreamSha256": "9e8931986345bcfd9c0e0c185fb251327265194b9ab7fe32929998c7091057e1",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NovelPing[readnovelfull].js",
-   "version": "2.3.4"
+   "version": "2.4.0"
   },
   "novelrest": {
    "upstreamSha256": "55d42dcdfd0cf92909b403a1783b3556be3512cb3c24cc6cc5e5dad88a0783fc",
@@ -1487,9 +1492,9 @@
    "version": "1.0.1"
   },
   "readnovelfull": {
-   "upstreamSha256": "d5cb1fb4c9176d8ef6b339501968673cdf4d36767f5ecafaa87e400208d9c6be",
+   "upstreamSha256": "8e907796e68dd0990c8d32d164c8effc598e30741ed2bdc9612601b5c9937aca",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/ReadNovelFull[readnovelfull].js",
-   "version": "2.3.4"
+   "version": "2.4.0"
   },
   "rechapters": {
    "upstreamSha256": "953d83a0ac723470b1e44631eab715fbecc1fa913579676fc1f5abf88310ef32",
