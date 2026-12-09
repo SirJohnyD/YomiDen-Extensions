@@ -1,4 +1,4 @@
-/* YomiDen plugin generated from lightnovel-crawler (GPL-3.0): sources/en/r/readnovelfull.py @ 8d7cdd155854
+/* YomiDen plugin generated from lightnovel-crawler (GPL-3.0): sources/en/r/readnovelfull.py @ ce7562472f2c
  * template: NovelFullTemplate -> novelfull. Do not edit; regenerate with ydn/tools/lncrawl-gen. */
 var cheerio = require("cheerio");
 var fetchLib = require("@libs/fetch");
@@ -290,7 +290,7 @@ var CONFIG = {
   "badTagText": {},
   "lncrawl": {
     "file": "sources/en/r/readnovelfull.py",
-    "commit": "8d7cdd15585431777fb2ab44f02d8633962819ac",
+    "commit": "ce7562472f2c284b2e632ca1137d20c84b5bfe23",
     "template": "NovelFullTemplate",
     "customized": []
   }

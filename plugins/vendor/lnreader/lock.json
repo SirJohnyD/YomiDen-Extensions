@@ -1,5 +1,5 @@
 {
- "commit": "8b9f745b35eaac6c5592c87a0097bd197a3a7544",
+ "commit": "5ac8f5fdcaa94ac90718cac3d6bc3a9993f6e8f9",
  "plugins": {
   "1stkissnovel": {
    "upstreamSha256": "318f7530713825bc8861eab68d80432d96389880b70f5de653c0f65c3001c3a8",
@@ -157,9 +157,9 @@
    "version": "1.1.13"
   },
   "archiveofourown": {
-   "upstreamSha256": "06fc6a6f6f8a94ec453232d92510c9c0a135ea008a3f1812c3581f8f0c7be135",
+   "upstreamSha256": "2521d4a374b3a929ac8f084d874819ada58f72f1301b24a0640343ed7acd1ae4",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/ao3.js",
-   "version": "1.2.0"
+   "version": "1.3.0"
   },
   "arnovel": {
    "upstreamSha256": "286af47488c63ed68caec53bb9cd5ab8613ce5fb7dff63195d9d7fca0a8e9783",
@@ -1277,9 +1277,9 @@
    "version": "2.4.1"
   },
   "novelphoenix": {
-   "upstreamSha256": "20beb5468b185f13739da8ac5d49fcc0b9fd4a577b896abf9ac5aede2e7fdb62",
+   "upstreamSha256": "c8fc816f71b1dfdd9866a858ffa7c84bad4bcf80e7125864f57523c398048502",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NovelPhoenix[novelfire].js",
-   "version": "1.0.5"
+   "version": "1.1.1"
   },
   "novelping": {
    "upstreamSha256": "9e8931986345bcfd9c0e0c185fb251327265194b9ab7fe32929998c7091057e1",
