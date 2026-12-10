@@ -1,10 +1,10 @@
 {
- "commit": "5ac8f5fdcaa94ac90718cac3d6bc3a9993f6e8f9",
+ "commit": "8342f0eef856fad5c6d6b3fc15da1da441404898",
  "plugins": {
   "1stkissnovel": {
-   "upstreamSha256": "318f7530713825bc8861eab68d80432d96389880b70f5de653c0f65c3001c3a8",
+   "upstreamSha256": "2b8db0b70815ff26d5bafe6e1ce251c3db573e841c37cba345ca2d8761b3f0a7",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/FirstKissNovel[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "69shu": {
    "upstreamSha256": "ad8b1b6e04b76a39c7b71cb935766b2d8a8eb60df51287f89f6e65ce73e352d5",
@@ -17,9 +17,9 @@
    "version": "1.2.4"
   },
   "AnimesHoy12": {
-   "upstreamSha256": "55ab03de6f2c97a5796865348f73a704d3483616ea6013d99b81e162a0e7e6ba",
+   "upstreamSha256": "1b2350bf88667d06ee4bc9a7941b943c5d386dff6f7ed6c34202e0faab8f52a7",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/spanish/AnimesHoy12[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "DDL.com": {
    "upstreamSha256": "41f1b6a982d508a6bc16fbcae989862c3ebfd58f94803fc5275ea6e139cc1bf5",
@@ -52,9 +52,9 @@
    "version": "1.3.2"
   },
   "Kakikata": {
-   "upstreamSha256": "211367fac2821577321b1a069a5ae7fb836f77f8d426b02ab8f34b88b29d6d05",
+   "upstreamSha256": "b47fe9f7fad1a6c275fb350e8136349556c1b3355450bf6ff7bf824ecd112518",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/turkish/kakikata[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "LeafStudio": {
    "upstreamSha256": "504aeefe60d71b04589a02c6316cacade254ba8ce69941f76f165a20cd0af7d7",
@@ -62,9 +62,9 @@
    "version": "1.0.1"
   },
   "LightNovelUpdates": {
-   "upstreamSha256": "b301b237320d44da83c6373f02f3ef7d5d4a41c185100fbd9c3a0f6de8a9dc13",
+   "upstreamSha256": "22f1c25bf02d7b27f093f9b7ff0bc788ee87f7c00de5add8ea309fb48894601d",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/LightNovelUpdates[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "NO.net": {
    "upstreamSha256": "b197de9da0f598d850912d2035b67ee74893d376977de56b387d7f6aa4d80112",
@@ -97,9 +97,9 @@
    "version": "1.0.5"
   },
   "TCSega": {
-   "upstreamSha256": "6a15e7b2f3139d03d4b352aacc6a3e35e711c049a88827e50cf3a524b6af0c5c",
+   "upstreamSha256": "f7e3f31fbbd754e785702724a2404d7c2c7b01001e32427f3afe20e239f6a7a1",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/spanish/TC&Sega[lightnovelwp].js",
-   "version": "1.1.14"
+   "version": "1.2.13"
   },
   "TL": {
    "upstreamSha256": "dd1a3ba62dcd9d247662c7729e652283de0ac17fb7d146003f76b65d9f38afa0",
@@ -127,9 +127,9 @@
    "version": "2.4.0"
   },
   "allnovelread": {
-   "upstreamSha256": "92f39b6937367970559f55a2e8451d53a592cf86b176232e418220e48c240178",
+   "upstreamSha256": "810a3d258d1ea285a351c4a1bf4071334e07ad246a08006cae1c4fa38f557591",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/spanish/AllNovelRead[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "anf.net": {
    "upstreamSha256": "136eb4ed8bf3e5ced1ba673f99096d1110bfd31b77152feccc0b1b97c4c86f84",
@@ -147,14 +147,14 @@
    "version": "1.0.1"
   },
   "anslid": {
-   "upstreamSha256": "7acfc08ca23315b8998be28c8c64b7b50ed1e51e8bdef6ee52ba891159769122",
+   "upstreamSha256": "1bf2e4ee3908a253d8484dd6e7ce3a2d5c444e3eb17e1de87ffc749f5c5ff0e1",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/spanish/Anslid[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "arcane": {
-   "upstreamSha256": "5dcafdde06c4e7d9cbcc81cc2d8d0b3dfe78b257efe9fef4c712220c567a0615",
+   "upstreamSha256": "436bcb649bfccb779eb01f2c79886fb38c84c375f0def8c854a0e274fb4df75c",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/ArcaneTranslations[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "archiveofourown": {
    "upstreamSha256": "2521d4a374b3a929ac8f084d874819ada58f72f1301b24a0640343ed7acd1ae4",
@@ -162,9 +162,9 @@
    "version": "1.3.0"
   },
   "arnovel": {
-   "upstreamSha256": "286af47488c63ed68caec53bb9cd5ab8613ce5fb7dff63195d9d7fca0a8e9783",
+   "upstreamSha256": "234d0b7da858e23a40c1fe5d4038c3ff19b74e049191a1be6ffe3de5592adf94",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/arabic/ArNovel[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "asianfanfics": {
    "upstreamSha256": "500f74ff7b2cd86026640ac15407f6a4dae3be39fed44749c5bb3b467343d304",
@@ -176,10 +176,15 @@
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/asianhobbyist.js",
    "version": "1.0.1"
   },
+  "asianovel": {
+   "upstreamSha256": "6b8d68a698a020943988610d6bc0767927ccf500692b40b86558a1a380dbf624",
+   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/asianovel.js",
+   "version": "1.0.0"
+  },
   "asuralightnovel": {
-   "upstreamSha256": "09fc49e6f4f1d0e2d194ef3fb1cfad66ccc60846efe7331c6e8e38be8e5fd5e6",
+   "upstreamSha256": "8e94f7918766e0a0bf7ff12273feea1c7142671e8649e343830b80be25c7fcbe",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/SrankManga[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "asurascans": {
    "upstreamSha256": "64b9b156fe480cd52543b7c02a85ba7e741426340ec8f155d16a107fdab95d23",
@@ -192,9 +197,9 @@
    "version": "1.0.1"
   },
   "azora": {
-   "upstreamSha256": "fc02cfc777713d54b87cae3765cde47827bc1bf8c34853b3ea75db63a3957510",
+   "upstreamSha256": "c6c3a7f47abc93d290a99663b12d71cfebde40b7b39b67fa3c9ec4ba0f7750a6",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/arabic/Azora[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "azorafly": {
    "upstreamSha256": "6b9a9cfb39374feff49c96b47d165c16c5619f4757d14e66115cc8e62ef7eb4c",
@@ -202,14 +207,14 @@
    "version": "1.0.0"
   },
   "azraznovel": {
-   "upstreamSha256": "e1a787670cbc50543294ac12bccaaa97afe122d781f221cbc058b39b5c1330f3",
+   "upstreamSha256": "ae6f4130d03f223d4935e5fc3de755b91df06e220c20f13a77b16ecb92e11153",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/turkish/ArazNovel[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "bacalightnovel": {
-   "upstreamSha256": "8dca5f28747dd02e774685f95874ac17b7c119018ab8c92ff326299b32b9ed73",
+   "upstreamSha256": "12fc44228b1748334c87774f7ef34e0f32739849af4749bdf4ee488ec25ee52d",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/indonesian/BacaLightNovel[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "bailiantales": {
    "upstreamSha256": "4f65b121fd1357e31b31753050b91943f2567de6a99a568d22d1bcd15781ddac",
@@ -232,14 +237,14 @@
    "version": "1.1.1"
   },
   "bellereservoir": {
-   "upstreamSha256": "de6d22265d09763381c5292b3af416836fe6200d4c6989d19ed873462d5bda3c",
+   "upstreamSha256": "37463081b3dd74b20d92c60e8d53a1c2fb1cd40202e609c5a245b5c55bcbde16",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/BelleRepository[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "betternovels": {
-   "upstreamSha256": "6fbc6c01c91a5edf96e967f04feacb4a3e3e83c4cd3c3617779ea522945ccb45",
+   "upstreamSha256": "971bc2342423379e935456580b4ac71a8df19c7fc85b39ce0d84c1be35bbfa40",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/portuguese/BetterNovels[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "bllate-api": {
    "upstreamSha256": "f1d9ac46553205e8a4fdabd88bf021bf618f243030bf9797ac707605a81b55dc",
@@ -262,9 +267,9 @@
    "version": "1.0.2"
   },
   "blumeverse": {
-   "upstreamSha256": "ae03961f4046744eae7f6946e16f40fb53daa1e172fd843ef3f86d66f3c6e850",
+   "upstreamSha256": "ee877492392cb43a4552e6590d42f603ea688ae4e19b72ad7dce1342f2419f8d",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/BlumeVerse[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "bookhamster": {
    "upstreamSha256": "dbe27aad80336594519eefb2900a00a2763cd72040b13bdd8101d721afe826cc",
@@ -292,9 +297,9 @@
    "version": "1.0.0"
   },
   "boxnovel": {
-   "upstreamSha256": "5e0d4018d84f156b79051f1acdc54ac608b02e97c9e948bc6bc709a7fe908a3a",
+   "upstreamSha256": "c1710402ed5570bc8fb5c984d6b65ee3f52b745d3a2c17cdd25221a1cba2b628",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/BoxNovel[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "brightnovels": {
    "upstreamSha256": "3fe857caffe17232d428cb03d6e6c3745962636c26659886db4a5ba2cdef7b74",
@@ -317,9 +322,9 @@
    "version": "1.0.1"
   },
   "centralnovel": {
-   "upstreamSha256": "2b074fab59ea41ff14feb3f11cad35f1c5015b2f52820cfb3601ab90a1075944",
+   "upstreamSha256": "60a0d84366b36f44ca36dddb993fffa81c4532d2dee4899a3956917455009599",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/portuguese/CentralNovel[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "cherrymistcafe": {
    "upstreamSha256": "6d462a378408c83a88240e241b419ac0d10bf106b94bd8c9ba1f504299e9cc96",
@@ -342,14 +347,14 @@
    "version": "1.0.4"
   },
   "citrusaurora": {
-   "upstreamSha256": "d9a40e3eef845139ec219b7b95a5171d8e0efa4a46ee073d449ef2e5dac015b5",
+   "upstreamSha256": "f60c2a72aa9ba083e1479fdf8681ce640d29a6d482331f753eb2fdaf941d4b0a",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/CitrusAurora[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "coralboutique": {
-   "upstreamSha256": "4e3bc3f879f5b19d557050c671fe9539a4239de2caf0e5d10a8d50bc7dfc342b",
+   "upstreamSha256": "92e4cbd302439a21cd9f0be472fc95a4b6d5cf9ec961dd5e00496dfede094759",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/CoralBoutique[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "cotereader": {
    "upstreamSha256": "2a15485bfa0af6c975c992aa1a495bce1fce55ecd8e54468c9095271794a8003",
@@ -357,9 +362,9 @@
    "version": "1.0.8"
   },
   "cpunovel": {
-   "upstreamSha256": "23b87c0de676bc608fc3be1d1479fa509bc282977a61c5e7a92e863aea8166a6",
+   "upstreamSha256": "67ef39605b1fc1cfed3b68d7b816b07d8d02b4d4bceef518fa603a7478ba60ac",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/CPUnovel[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "craneanime": {
    "upstreamSha256": "52df44e58100642199604a19668d363a6db8eacc193cb755c1b3f9b52aa1d616",
@@ -382,9 +387,9 @@
    "version": "1.3.1"
   },
   "daonovel": {
-   "upstreamSha256": "5a071576f6fd73a896661d8a52bb8aad935318b92759e1fb5073adb6f8f45df6",
+   "upstreamSha256": "be01db439881f5fc5e8af98acc40baeb80ba5c0cedef274a841dc0b42a26b766",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/DaoNovel[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "daotekno": {
    "upstreamSha256": "61198568444c4d99f699f72c2eeb7f130bfd0f36f661e58d9b496e660426e49c",
@@ -392,9 +397,9 @@
    "version": "1.0.4"
   },
   "daotranslate": {
-   "upstreamSha256": "711cbd4d908c4f7b3661abacdec765e38b3534e2028ed860f143491d9617ccea",
+   "upstreamSha256": "0af0a58eeed929ec5ee216345c16c454c543f5bbaaad1101ec818abfad2c63ce",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/DaoTranslate[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "dearestrosalie": {
    "upstreamSha256": "f1c235e5fd1bc9f9b7d07b6403cd24447f2bc839c9311375cf6d6f51641e4767",
@@ -406,15 +411,20 @@
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/decodednovels.js",
    "version": "1.0.1"
   },
+  "devilnovels": {
+   "upstreamSha256": "4afa186947967609acdd8ea711b629b41f8a837c4fd96d20264dc586dae2a28f",
+   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/spanish/devilnovels.js",
+   "version": "1.0.0"
+  },
   "dilartube": {
    "upstreamSha256": "5a4fb9d91c20ed5036a152d106d2670ccb1213729ceba1fa90cb7efcb0770ef7",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/arabic/dilartube.js",
    "version": "1.0.3"
   },
   "dobynovels": {
-   "upstreamSha256": "319c646845de214152201730724c05a5067766614a3aef2335a9451eb76bf998",
+   "upstreamSha256": "0475f0496965483b31f870dc7bf67da233955215e69e9239a46abe1ba2e119cd",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/DobyNovels[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "dobytranslations": {
    "upstreamSha256": "aaa8e45b4b66cdaa92b052d52002fe9f6874a5936d7a7f2a151f5565027e8172",
@@ -427,9 +437,9 @@
    "version": "3.1.0"
   },
   "dragontea": {
-   "upstreamSha256": "6b7127aaaf62e48b71cf63be87acb70008081e205c391f264968b3dbed0c7bed",
+   "upstreamSha256": "1b153608347931c0238faf4f6bfd745dba7ac2fee4a6e998b2d7d2135295b15e",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/DragonTea[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "dreambigtl": {
    "upstreamSha256": "c3125910ea5bb7d24ed0a7b743751bd130c3dbf969ca1aedff22d43b7a7bf574",
@@ -442,9 +452,9 @@
    "version": "1.1.2"
   },
   "duskblossoms": {
-   "upstreamSha256": "f51fbce50dc337d1cce7a8351bb5660a2c11c09eb50ded6fcd6672c61f53088c",
+   "upstreamSha256": "98366d0f0981d8cf118ed187809b153b69c1f92de8c28191c5076df360a74be5",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/DuskBlossoms[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "eatapplepies": {
    "upstreamSha256": "d7d55b4afdcada48f74c91f76a5bfc88885acf0c3930faa25467c4b61024cc5c",
@@ -457,14 +467,14 @@
    "version": "1.0.1"
   },
   "ekitaplar": {
-   "upstreamSha256": "cfdfd639d4ff345947485a37bf8611cac6b67a1b04f62f806fc8efa25fad41e8",
+   "upstreamSha256": "f86c8be2607054f2b5077e323a208f353022ad7393d1d6b8f68d489ed02ce34f",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/turkish/EKTAPLAR[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "ellotl": {
-   "upstreamSha256": "e3cf30752c4088b98c7483a9673b09fc5185ba3aed75a163c4be4a59dd0fb181",
+   "upstreamSha256": "cc3d2dcfea1a10a74b8c081950f8c17f7d7c9a37b7db63d2fe1ea0707c09ccb6",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/ElloTL[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "empirenovel": {
    "upstreamSha256": "e2d127cab661ae74943defe23b1a8b0d1b97ce837b84e9056223d9d10e9635e3",
@@ -482,14 +492,14 @@
    "version": "1.0.2"
   },
   "eternalune": {
-   "upstreamSha256": "ef1dc7ed34986f4524b859ac8b9fa35f136a6808eaa87a2f35aa2399cca90369",
+   "upstreamSha256": "185e55c6a2365041e3cf9cff8650da8a1371388bcc645930ea3321871a126772",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/Eternalune[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "etudetranslations": {
-   "upstreamSha256": "43b8ac3317cf48f53764b5b38cf70f382fd20157b65f744004e33564082ece4f",
+   "upstreamSha256": "68f17c5769cd94ad8af5ab81223bc7bb42a52c520a61c1174bd16a79c580fbff",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/EtudeTranslations[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "experimentaltranslations": {
    "upstreamSha256": "84b5cc4c79a3db9a522dad86da6ed2aa2f715648bae1f19b86779f6bfaf1e126",
@@ -507,14 +517,14 @@
    "version": "1.0.5"
   },
   "fanstranslations": {
-   "upstreamSha256": "2dbe0385be155ae2389d24e4fe0f910c873aa3e2299fee4859711f0df8a4035d",
+   "upstreamSha256": "5c626a62777958d6f99f29a31178c04f4debdd4f231e1271db464b462a6912c7",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/FansTranslations[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "fenrir": {
-   "upstreamSha256": "57e1a1a583beb7a034d8ffb5880b52cf152a6a48b559d797b6b52deb4934be78",
+   "upstreamSha256": "ae23e490ae3b8e049e6bb17cbf2c759539115b7e33a887d197aab3e50d6b2db4",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/fenrirrealm.js",
-   "version": "1.2.1"
+   "version": "1.2.2"
   },
   "ficbook": {
    "upstreamSha256": "36ebf38164c78488b3adcc86854a487181be813782d0cf414af4f483ffe7b1b1",
@@ -537,14 +547,14 @@
    "version": "1.0.1"
   },
   "fortuneeternal": {
-   "upstreamSha256": "54707c2dfea79232b291ddc82a5d1ca96a13444e3c0cef62da7fe165bfd9fa01",
+   "upstreamSha256": "0000ab328a7fab36ee09131707b3ff1591e24965cdf3f543a75017d39393233c",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/korean/FortuneEternal[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "foxaholic": {
-   "upstreamSha256": "6987ed41abac9b3248f603f4f77e7cbd713dffd9788ec3b737f86c6ec9f53ba0",
+   "upstreamSha256": "c8698d261197d3824dab07bb3136b238c6e76bd809256b82d50abb4b0fdec08c",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/Foxaholic[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "foxteller": {
    "upstreamSha256": "751c95bfc941c1d7a37329e12c4d5f0cb4715fd4ce08350b49ed6ae75e841de7",
@@ -552,19 +562,19 @@
    "version": "1.0.4"
   },
   "freekolnovel": {
-   "upstreamSha256": "35a7ccdd5c013b157a542f20c861f8305ab1ca3c70b071007c3caaa6241b6e08",
+   "upstreamSha256": "e0306fe5083f27923e056c4eac2476e7d88158b826a4b8d7348b54c9a1540036",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/arabic/FreeKolNovel[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "galaxynovels": {
-   "upstreamSha256": "1d69e2f6e66ca0dd89bf51706fe857157872c6361e8463be36d6045045916952",
+   "upstreamSha256": "81135a837d3dddebea804bb3c7e2a688c83d61886910dddad48e985a647ed6be",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/arabic/galaxynovels.js",
-   "version": "1.1.1"
+   "version": "1.1.2"
   },
   "galaxytranslations": {
-   "upstreamSha256": "0b53031113d8f0bc55b3b4c0bfa2966c9879c8ce00a27a6de0517e0f0665e1e6",
+   "upstreamSha256": "fd31785ffb77680215c7b14f2bc2031e6e648dbda3f954531e72ced06c487f7f",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/GalaxyTranslations[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "genesistudio": {
    "upstreamSha256": "ede80dc4c5fe4284a9bdc4bee03956dc6ecd896c8000a7a506d9985f3f2f00e3",
@@ -582,9 +592,9 @@
    "version": "1.0.1"
   },
   "guavaread": {
-   "upstreamSha256": "ea64ae0868effda3b10ae443dbee4419e7f2264f78ab88d1d20428f708fce195",
+   "upstreamSha256": "f4588ecf1cc0e8d6367c7d9ba50b0486915c1001b445a2a21e19a5f381d67c1a",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/Guavaread[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "hangulplanet": {
    "upstreamSha256": "a3669aa7b9bb0d84a71ad03b4867111e4160d650595a665a422eeccf6629b102",
@@ -607,14 +617,14 @@
    "version": "1.0.3"
   },
   "hiraethtranslation": {
-   "upstreamSha256": "81ef4e2996b072bd13aad4d409572d72512d88a3190f48ee44e73293c8a54540",
+   "upstreamSha256": "2db3c47bc615b8743cf627b595a153c639d79d0945e2165504664444ff4557d6",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/HiraethTranslation[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "hizomanga": {
-   "upstreamSha256": "b38bd7b3bd7dfefcaed4ec156b5519eb3a973340ad6584cf2b70ac5ef4880530",
+   "upstreamSha256": "1ca9af600abf912f7d195034df729a4efa53a28cd9d94331d4eda07193c7d244",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/arabic/HizoManga[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "hotnovelpub": {
    "upstreamSha256": "05fff27b28b7deecb8d97609d2dcff37b26b9a285a120f3c5388b968485d4184",
@@ -622,9 +632,9 @@
    "version": "1.0.1"
   },
   "hyacinthbloom": {
-   "upstreamSha256": "722d41b8aaa6cf02e263f7c30ca31f2afb6d6ab5eff1a39c27a21dfd706f6865",
+   "upstreamSha256": "bf5581405b73dc6b15460511804cc37056566ddbaf8f0525af2dcc8f22fa3184",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/HyacinthinBloom[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "ifreedom": {
    "upstreamSha256": "32b468285937a1c062e873237a7196d8d672a78c2369f3c45c03f6754ab53e92",
@@ -657,9 +667,9 @@
    "version": "1.0.3"
   },
   "ippotranslations": {
-   "upstreamSha256": "bb852083c37cc94688588f7cde0e50a3b38b6259fba6b8af5c318dbda41fdeb5",
+   "upstreamSha256": "839f4271be30c631ad3217806e6671bd1a89cda56fe42d2fa77c0c0b51dd81ce",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/Ippotranslations[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "isogashiineeto": {
    "upstreamSha256": "387631854b06b7680c5d980e259c6cf46b6ce3c9c0ccb6820e24c1b5acf8cdfb",
@@ -707,14 +717,14 @@
    "version": "2.0.2"
   },
   "keopi": {
-   "upstreamSha256": "a522805c43c766bd65c76e3454cac3d949c9bbc7e9d3e15d48d7c545bf310241",
+   "upstreamSha256": "7eb82a3765be6b663ac8b3f18385b274338be4961019156e55d572b71b31d44f",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/KeopiTranslations[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "kiniga": {
-   "upstreamSha256": "c135b92ebd2eb255f6e41e36b9232e1802ccedcdd70c2a65fed17c2cad73cec4",
+   "upstreamSha256": "ae1fd427ebe8c35514d9921cd0caedd10d006bb248590bdf6b08d59672a2d648",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/portuguese/Kiniga[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "kisswood": {
    "upstreamSha256": "995893b81702ad1cb512b8c30781515b9244aef61b4981e538d01843dbf59938",
@@ -722,19 +732,19 @@
    "version": "1.0.4"
   },
   "knoxt": {
-   "upstreamSha256": "198157635f0ba9cdddd7a18ae9805d1794a057d56d8bcee67c5ca46c12bdb4a4",
+   "upstreamSha256": "eedeeed6750bdb823aadd30702343f60be334f1da00c27b89186c3ed27cd9b07",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/KnoxT[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "kodekslibrary": {
-   "upstreamSha256": "7426c6fd6614112125889e75530e0923ac047c3d3dac5e641fa59bfc59e31909",
+   "upstreamSha256": "e522b3b641adbea6a6ed328bba05686c8a6c6f8f9448dc827f9a111bce9f3f01",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/turkish/KodeksLibrary[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "kolnovel": {
-   "upstreamSha256": "409e64fa0ab36e4ffd38deaedb6b89001b27f4009e87a30beb1705a7b33d2186",
+   "upstreamSha256": "e11f562dbdf2221132f9abd6962f1e6f8fe7e1be12d407f48aa36cea38ac84fe",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/arabic/KolNovel[lightnovelwp].js",
-   "version": "1.1.23"
+   "version": "1.2.22"
   },
   "komga": {
    "upstreamSha256": "058e8151483fe6843b895656ccc91fbf1bec06ffecf0cdeab4067aedb6c8d2e9",
@@ -752,9 +762,9 @@
    "version": "1.0.1"
   },
   "lazygirltranslations": {
-   "upstreamSha256": "514028668ebf18bec731ed84b48c2dc85eaab520149859ebc446951b276b39a6",
+   "upstreamSha256": "7d0866eea5f85b483e6b14758712baef1cd2f972e399ffe6a86500d3ee534221",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/LazyGirlTranslations[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "lewenn": {
    "upstreamSha256": "58f267921f26ee269dc9c6f6ba9ca705e0e29d10de47610d5c360a44ea57af47",
@@ -772,9 +782,9 @@
    "version": "1.0.0"
   },
   "lightnovelbrasil": {
-   "upstreamSha256": "43eae39050ccf1316a6d2c6cc402303767694a1696592e42587794c85af3c172",
+   "upstreamSha256": "1d032bd85d64aa3187b0c428c36b39d670c958292f73254752e4d39a1980bd0c",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/portuguese/LightNovelBrasil[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "lightnovelcave": {
    "upstreamSha256": "05ba585aca07290d6af0f4cdeaded29ce540be5d4a37de62982fdd9759b196d4",
@@ -787,9 +797,9 @@
    "version": "1.0.1"
   },
   "lightnovelfr": {
-   "upstreamSha256": "09134a70c3ba5c81a2f1476e052d2fd6cbff33c2f1d4097548bb5e770d307b49",
+   "upstreamSha256": "50de0e818c4cbdec9d9476341a8885694f80cc602228e444775d0d4cec34384f",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/french/LighNovelFR[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "lightnovelplus": {
    "upstreamSha256": "c782e1204f994f8d62a587005c17e970feb577508ed07ea75ed463fa4cfeac4b",
@@ -852,9 +862,9 @@
    "version": "1.1.2"
   },
   "lnheaven": {
-   "upstreamSha256": "6e78fd9ff76160bceb4b10942f52aecd30149de6904911b76f963aa4e21d1ac9",
+   "upstreamSha256": "fdd979e1e642a13c171f6e7f535f697207a6f3906486371e5afdc812902123f7",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/LightNovelHeaven[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "lnmakineceviri": {
    "upstreamSha256": "8c458a545dd9c7cf07290977568a158614532fb672f20a28b7dd313cc09a137e",
@@ -877,9 +887,9 @@
    "version": "1.0.3"
   },
   "lovelyblossoms": {
-   "upstreamSha256": "b65f787df258e8470fc3c7ee87eb2431e0b2a8eb6fcbeb86e443db2ee33ca799",
+   "upstreamSha256": "24d55304fdf413b59d674b9e7a991da97ca1dd44fab9e1509dfa99314fdae369",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/Lovelyblossoms[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "ltnovel": {
    "upstreamSha256": "21871f3df46162df82be7f5857803d7904536156e64b316c3939d72e6a8db305",
@@ -887,9 +897,9 @@
    "version": "1.0.4"
   },
   "lullobox": {
-   "upstreamSha256": "a1f3e700c9c181f0eca6844de9c051a879f8590ae8a01300e126d1e797900c2c",
+   "upstreamSha256": "d61991f6ecc52a9487c1bd07011b11da3bb841203b1b454c607e7cf2735305df",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/LulloBox[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "luminaretranslations": {
    "upstreamSha256": "de870426dd8cc2017a4ddd8681128135334882f73acd6944a355e1ddf3a24677",
@@ -897,9 +907,14 @@
    "version": "1.0.1"
   },
   "lunarletters": {
-   "upstreamSha256": "1c5fd01e852cc2f0d08a8d0789a5ea9797c4e81e4f684e3e7b25ca09673e3eac",
+   "upstreamSha256": "a015a3f3fddbeaeba368b7bf608f3ba3323042addda11b024fdd902210fdd13f",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/LunarLetters[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
+  },
+  "lunoxscans": {
+   "upstreamSha256": "64c08f2f9e6510dd6d287324523c64e22ad5c3ee66089ebbee173514fcd1f94c",
+   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/lunoxscans.js",
+   "version": "1.0.0"
   },
   "lupussensei": {
    "upstreamSha256": "9e3ebcc4869d94a8ba59fb8f1e36e522f81569274593124d99ca36b4244b3e7c",
@@ -927,9 +942,9 @@
    "version": "1.0.1"
   },
   "massnovel": {
-   "upstreamSha256": "a1eed8c353d752ace6b09a9b647777379b8bc4556f2b96c8fc9fd376d27c346f",
+   "upstreamSha256": "da51b8935a44c5205cc0d84f0ca98dce3827f1cde1e117a7aab1061f4bd723cc",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/french/MassNovel[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "meionovel": {
    "upstreamSha256": "6680150643f574c4ceec66fc48e365912bf59218f51c0f1ddfdcafb28d8ad406",
@@ -937,9 +952,9 @@
    "version": "3.0.0"
   },
   "meownovel": {
-   "upstreamSha256": "6d8d4bab0bae3cbf507be9b8e23ffaf651bd910da06e583ec24a887b8a7b36b4",
+   "upstreamSha256": "9f88f1367e1b73bd8d3a351ea318fa730bf62e630f310395e15066399f105ef9",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/Meownovel[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "miraiknovels": {
    "upstreamSha256": "37bb97d426a8b3823b99fd1ffbf36d132223730200ef515e4f2ad14ca809a5e3",
@@ -962,24 +977,24 @@
    "version": "1.0.0"
   },
   "moonlightnovel": {
-   "upstreamSha256": "d2541ecdef71856d63454536e52438dde305194a334ee2ab5cd4171e4390684b",
+   "upstreamSha256": "204b12f61b362fe7fc1eb367473e4737952e33a1a9cbd5e4df7afa40e81ce86a",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/MoonlightNovels[lightnovelwp].js",
-   "version": "1.1.14"
+   "version": "1.2.13"
   },
   "morenovel": {
-   "upstreamSha256": "56a110bf1fcb94ed358c94f5fe481be833c16654f68230831e6d1fbaa27fae3d",
+   "upstreamSha256": "8d504b90bde3694e5e88cadc078c4c41688fb7a357cfdb7d5bc3ac2f33810c75",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/indonesian/Vanovel[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "mostnovel": {
-   "upstreamSha256": "d9c1bca9e0a6d7982261b07adf3f187ae99056e87d25b514abecdf5cd7145974",
+   "upstreamSha256": "0a37484724794c3b3b510bc76cff1b2caae3c7ece4002c6844a08a609022e65c",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/MostNovel[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "mtl-novel": {
-   "upstreamSha256": "b5b6255fe96bdeb2cd9cf4014ff211a6a38374516d39012b481c2e964652c588",
+   "upstreamSha256": "a028846098a752d39a452f27c16e00ac3d9ef686027e0c2db34d357499d524a6",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/MTLNovel[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "mtlarabic": {
    "upstreamSha256": "4e4d39ca53221c13e28255ecdd67ee53f62bc72db60856e81fb0d15830142c53",
@@ -1032,19 +1047,19 @@
    "version": "1.0.1"
   },
   "mysticalmerries": {
-   "upstreamSha256": "05ea7e038684b16e06dca5b2a45a119e2b53979840c2f1d40576ed023b9ec06c",
+   "upstreamSha256": "d4cef8e0767576233628a1ba63c2bb70862f189daf7d627947269d95ce48e0f7",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/MysticalSeries[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "nabiscans": {
-   "upstreamSha256": "cd1862c703a3fdd47ec41f1bfd74e5842279ea1f9fb6905a20a52ec9d69544f4",
+   "upstreamSha256": "1532b395481e02a7cf514d1d1d1758999647fd47578b2767f97ac1859c1d4dfb",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/turkish/NABSCANS[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "namevt": {
-   "upstreamSha256": "c2a03e65725f7ee99ff5ba7c35fba0a60d430506c2c55e47592ea1141a032b0d",
+   "upstreamSha256": "6a36f0cac062bef30e4665068e0426964945e983db96b03c5e04e6292f0ce150",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/turkish/Namevt[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "neobook": {
    "upstreamSha256": "4b73e1ac84476aff79f1d1c640183ce8703a8b37aafd59ff18638d33a2a47a9d",
@@ -1052,9 +1067,9 @@
    "version": "1.0.4"
   },
   "neosekaiTLS": {
-   "upstreamSha256": "721a5f2900e43aa309fe696bbecbb0601024f92ee41bdeda88ea0dcef6052a84",
+   "upstreamSha256": "bcd327dacd588c3e9c839ffd730251f686fbe99aec5f9976f2b4917840c08376",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NeoSekaiTranslations[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "nephologytl": {
    "upstreamSha256": "75d7e9682b52fa298c302954000a417b16afc6112b7479863036c64a523d24cb",
@@ -1072,19 +1087,24 @@
    "version": "1.0.1"
   },
   "nitromanga": {
-   "upstreamSha256": "e8d1a13eedad77ba704bf4f53dce4e49d3f43a34db91730f0b080ad894456cc8",
+   "upstreamSha256": "624d88ae219dcb51fa0ddc7f1ce5521c97e59d72e5e6b69b04ad26c215f2803d",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NitroManga[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
+  },
+  "nobadnovel": {
+   "upstreamSha256": "934c2a35d37655be2ec95d684506312535bc117263f7c4f06ad7c426d4e360bf",
+   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/nobadnovel.js",
+   "version": "1.0.0"
   },
   "noblemtl": {
-   "upstreamSha256": "eb52f18d76d190f41344f87c5f60f688e2e585d6d82bbcb982086783f0488a0a",
+   "upstreamSha256": "ef96b31198e3238484a3cb3964493bee4e532c071317eeaad8a18bbf174683e0",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NobleMTL[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "noicetranslations": {
-   "upstreamSha256": "ce8752a19c72626b4d874f73b447fc407d64fd531551359ed7d62be2c4333a1a",
+   "upstreamSha256": "e02ccb2fe8991079394ccff737f843d4cc1b4cdec4d1da5d759ab660aab532bd",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NoiceTranslations[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "nova": {
    "upstreamSha256": "8cdf726da3f32463ecae9000787653e75074543dcff264a4ede526f18044dba3",
@@ -1092,14 +1112,14 @@
    "version": "1.1.1"
   },
   "novel-lucky": {
-   "upstreamSha256": "784fe10e94a35841c118879eea3fb1d827f35f39417cfd6faedd3a525bbb0174",
+   "upstreamSha256": "d9dc606b53b9cd829002b18d7bbe71e76d646f203be8cd2113fe9a76cacc13ff",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/thai/NovelLucky[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "novel4up": {
-   "upstreamSha256": "052dce540a244fdc5d3089c0d98db6309e13a751f3ef9be53d2373c295b98784",
+   "upstreamSha256": "a64a16a7c001a200e86d5a40e6e36038ad7b18829edca33cbf3d54a09979516c",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/arabic/Novel4Up[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "novel543": {
    "upstreamSha256": "081550ffcd76dbe57ecd3ac7410e5bc83d59fd2bdcc61574a5bd6fcbda88a969",
@@ -1112,14 +1132,14 @@
    "version": "1.0.2"
   },
   "novelId": {
-   "upstreamSha256": "be683af495e38177462c5667f593d99143673cbf87b94f595f2eb8f93974a81d",
+   "upstreamSha256": "1d4838e872823d78a74fa905b5cfd1209c60acbdb64ec14ee7a4efd6a4c2c164",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/indonesian/novelId.js",
-   "version": "1.0.1"
+   "version": "1.0.2"
   },
   "novelTL": {
-   "upstreamSha256": "39707d2146927173432117f66c335ecd27ef1b9d56682f5fd476296abc43866a",
+   "upstreamSha256": "506e2027d6272677b52b222be3f5f4d36bf9f752854c960f4bb0a7d54a3ab585",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NovelTranslate[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "novelaenespanol": {
    "upstreamSha256": "1bf6c9283683c31640196b17fd00b219373fb54f0e96fedf204e41e3dd0b6085",
@@ -1162,9 +1182,9 @@
    "version": "3.0.2"
   },
   "novelbookid": {
-   "upstreamSha256": "fcaf43f711f76505cdc9a169cb935618d6af424696d38cd6aa790ea8e7b406b2",
+   "upstreamSha256": "50668c3b0bd081004ed07400e636d8a3b3599036d2b0bb19288d1c1439252a0c",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/indonesian/NovelBookID[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "novelbuddy": {
    "upstreamSha256": "aad6cbc6137c1832d1be70136c1acb829d2055907d974fee439141eddf842863",
@@ -1205,6 +1225,11 @@
    "upstreamSha256": "828e530426bc6195445597f858c8befea379ab37dab5505bbd295ea36cd8e25b",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NovelFull[readnovelfull].js",
    "version": "2.4.0"
+  },
+  "novelgratis": {
+   "upstreamSha256": "050ce0a15880605edb1c8f639b23d453419ccfc1336af0a0c2738616ca3cc709",
+   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/indonesian/novelgratis.js",
+   "version": "1.0.0"
   },
   "novelhall": {
    "upstreamSha256": "a446505e0c6a9748815408d40bdf0e6a82992ddc0c09ea1aaeb85d394b9aeb64",
@@ -1247,24 +1272,24 @@
    "version": "2.0.3"
   },
   "novelmultiverse": {
-   "upstreamSha256": "807955984703355cfa60e8d4f9b081385d1ed8f9d6ea2a41f4969ab581e324c1",
+   "upstreamSha256": "12227b38dc0bb57d879167bc0cc42fce8b8524674a46235e6c5cede9bc0d88d9",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NovelMultiverse[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "novelnice": {
-   "upstreamSha256": "bbcfe666f02b64fec3ce0df69fe807dee990415c5b546993a088662e8053703a",
+   "upstreamSha256": "ae594885143ae2c46ba5fcfd207a45c12a4bd9b1a966c345083ca951f8199eb7",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NovelNice[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "novelninja": {
-   "upstreamSha256": "eedce7d6d895192a8318dac7f9a22943e406f660167906289c470467fb16194d",
+   "upstreamSha256": "ec5e431557507b8e6d8ba00a6c9fc0614e0aa1d704abecef94dcab07e2f1464f",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NovelNinja[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "noveloku": {
-   "upstreamSha256": "5edc4b0738c56bec21e92af0c441330ebb5c2a417dc4ad87b6b692cc0475917f",
+   "upstreamSha256": "4202eb459441f1f9be6e6ff44bed883439fd801fecc74703c299680f1c014f9d",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/turkish/Noveloku[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "novelonomicon": {
    "upstreamSha256": "aac631b60217d259de205d7375ff1be3038ac0aa88940d2e0d084dd3ede8631e",
@@ -1272,9 +1297,9 @@
    "version": "1.0.1"
   },
   "novelpdf": {
-   "upstreamSha256": "a5bfb00da8e507f07b91ed3d3676ad92d2fdeced9db59f125b61421f885beb6e",
+   "upstreamSha256": "03e6a09da4354c3619308e1380ce19b23d19cb68dc48cd55505b4cfe1eaa51d9",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/thai/NovelPDF[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "novelphoenix": {
    "upstreamSha256": "c8fc816f71b1dfdd9866a858ffa7c84bad4bcf80e7125864f57523c398048502",
@@ -1307,24 +1332,24 @@
    "version": "1.0.0"
   },
   "novelshort": {
-   "upstreamSha256": "db6c36cdf207b474a243926df42e27f48ca8d74ca9cd9a69ae745c629f220655",
+   "upstreamSha256": "3ecbefbec9512ec34c1a7efac099184612749d3ae7ed924ea2279b8990db3978",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NovelShort[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "novelsknight": {
-   "upstreamSha256": "6178454141bfb5bf879c2b53e3a102c83f712108b1bcde7b86c35c1f6b2c7742",
+   "upstreamSha256": "8d79207f5656bb73382b76d5bd447205695561ec21e1e9a6934133fb197080c0",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/NovelsKnight[lightnovelwp].js",
-   "version": "1.1.15"
+   "version": "1.2.14"
   },
   "novelsparadise": {
-   "upstreamSha256": "4922cd5b201ec75c73b71a8b5904b59abaf0077f049be5157dca72ac54a8d074",
+   "upstreamSha256": "0c772cbf46e0f89d176caa234f5967fc5e471588450fa0f63d00d5dc855f8808",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/arabic/NovelsParadise[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "noveltr": {
-   "upstreamSha256": "777b6762293b63cf77670ee91631866fa5fb62295d6eaa751a44007ee278711e",
+   "upstreamSha256": "85f357f7f5592afe1dcd8a280becca3befb4a43db549f5941173d9262dd402bd",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/turkish/NovelTR[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "noveltranslations18": {
    "upstreamSha256": "71f687e2da5ce9f30a12eb7305ae665f9eb07a2f4b85a5cd0281b525836ea1a1",
@@ -1357,9 +1382,9 @@
    "version": "1.0.0"
   },
   "olaoe": {
-   "upstreamSha256": "4ad5e1021137bdf0682b47f077d6671c83e7cb75c47bef5057ad06cba79b4e8d",
+   "upstreamSha256": "085041ca5eafa865c916abbfcc9ceeb58343632c7c69749af91a4fc7066a0539",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/arabic/Olaoecyou[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "onlinereadfreenovel": {
    "upstreamSha256": "95ae623bd9b835b7e1e680fdfd77f0641d7cddb927f70df4711b3c1abb6c09d5",
@@ -1367,24 +1392,24 @@
    "version": "1.0.1"
   },
   "ossantl": {
-   "upstreamSha256": "1d49cd42a85163c0d97c6ba21ef23d22056ae6b014ff6507bcb1db84558a451e",
+   "upstreamSha256": "0ab9c7edf1d6cde3815f16f770116025994a511eb05d60c219bc817aeadc69be",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/OssanTL[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "panchotranslations": {
-   "upstreamSha256": "99852314e52b3bd33a58b17560ca111e20a5989312d4bee40402cc1e459c121f",
+   "upstreamSha256": "96fd5e78504e51fe9aa6f89266d8b3789870b15523880b9368f27139a0dfb3cc",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/spanish/PanchoTranslations[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "pandamtl": {
-   "upstreamSha256": "d159e99743b3636a6ef170aa693e8a6c0e57247a2991337175a7e3a00ca830f1",
+   "upstreamSha256": "7ade3f22d26015c33c975d2738611c487e4bbffc17e8f7e3a67c871be304fd2f",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/PandaMachineTranslations[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "pasteltales": {
-   "upstreamSha256": "5f71b9364ac8dc07afe3c60e0238628271c5b79ed3fb3225da5c67cc448c5831",
+   "upstreamSha256": "ed6ca076c77bd1cc064fbe7430572ad839033963f677ed664d2a9996e723c62f",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/PastelTales[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "pawread": {
    "upstreamSha256": "b7b6273bddd3d3be4c872981ff883e7d22237045245171cd370165a7f4fc5e56",
@@ -1407,9 +1432,9 @@
    "version": "1.0.1"
   },
   "primodialtranslation": {
-   "upstreamSha256": "a76570dba326d3913ed07b3596e84abebd03a0a922fb6ed3af1f282cca79a7bf",
+   "upstreamSha256": "23b4558dc07a16fb64807853039cd35dc08594effd97790932c0e1abed523a57",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/PrimodialTranslation[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "prizmatranslation": {
    "upstreamSha256": "93beffc08c2ba584a4ff9c1ef3e0a12a90143f191878af155702e87dcbb4fc1b",
@@ -1432,9 +1457,9 @@
    "version": "1.1.2"
   },
   "ragnarscans": {
-   "upstreamSha256": "6560a03e9d1c62755ac73e906a85506aa21516d71c3668e788551d68719eaa45",
+   "upstreamSha256": "931e63829e21101e5d1fe979ed003fd8474b2f8a438279bbbaaba1166d198535",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/turkish/RagnarScans[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "rainofsnow": {
    "upstreamSha256": "04a8df189679e1b01e8e96786babc0379b578246584b427a6c7851cf2b474893",
@@ -1467,9 +1492,9 @@
    "version": "2.0.4"
   },
   "ranovel": {
-   "upstreamSha256": "a0e66694b4113f2bcad2307f9fdb8892f1b0ca92b26f990dd78e93369bb949f8",
+   "upstreamSha256": "4494d4946fbb2cb4fb3b14b05f3df718be9862a6ebbef7eb33cdd01b522da6e4",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/Ranovel[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "readallday": {
    "upstreamSha256": "4cf8e1a7f437b0aeca20221796ee9564484d3fedf8fa5be302ec7fb05cbcb662",
@@ -1477,14 +1502,19 @@
    "version": "1.0.1"
   },
   "readfanfic": {
-   "upstreamSha256": "5835e2eb517b643ffd8ba8dd4d807649290d8c3647da9517e8090bc64f32e490",
+   "upstreamSha256": "799712fd27973f734d7e07c5644bb8902be09e8228d545e3022ad74f39a4ed30",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/ReadFanfic[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "readfrom": {
    "upstreamSha256": "3c2195e39dcadec398967626b81f36204cace460c7c7c388e3053096abb5fbf3",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/readfrom.js",
    "version": "1.1.1"
+  },
+  "readhive": {
+   "upstreamSha256": "448a1a15d1ab528e89b8ea4628c7a87e8cc5c4499c3c8549c43096a8f677c295",
+   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/readhive.js",
+   "version": "1.0.0"
   },
   "readingpia": {
    "upstreamSha256": "29fd29fa5ce0664984679e823898d4f5bd5ab96687fc681fb55ce638a6d54337",
@@ -1507,9 +1537,9 @@
    "version": "1.0.1"
   },
   "requiemtls": {
-   "upstreamSha256": "955d35b42067a761179bef46baee2fc4b034542b3a58e6e35c70c9f2df5c4621",
+   "upstreamSha256": "6f256f1759756172f8f4e290d985572e16e86c8eac51e1f006f62be9a995aad9",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/RequiemTranslations[lightnovelwp].js",
-   "version": "1.1.17"
+   "version": "1.2.16"
   },
   "rewayahfans": {
    "upstreamSha256": "328347ab472c4e0c084f607daa479393b3153dcc64347e1559eb7ba6a57826bd",
@@ -1542,9 +1572,9 @@
    "version": "1.0.1"
   },
   "riwyat": {
-   "upstreamSha256": "272f2dc88d26a886fd4b7b48eec7d78c20085a0932eeae4b615f5d481ff63013",
+   "upstreamSha256": "55016612f4d68239b882893801fdc2275bbf68f77102bffc0567781ba85cfc33",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/arabic/Riwyat[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.1"
   },
   "royalroad": {
    "upstreamSha256": "2cfd37d857de9a0e9c70779734e43a3dc2b11c0ea5e49da044dd08b84a516107",
@@ -1577,14 +1607,19 @@
    "version": "1.0.2"
   },
   "salmonlatte": {
-   "upstreamSha256": "c2227901ce228ba154d1a3fc767f373f11687bc6d912fb3ecc63df9b23b51ed5",
+   "upstreamSha256": "980be80f577ef8091a4f5c0e90b3a5588c19dfc8df09e6fe8cac84f2a5fe30c8",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/SalmonLatte[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "scribblehub": {
    "upstreamSha256": "8e1244dfca8de42fccdf0bdef381917857aabb4e2811543615ab9b525841ceb4",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/scribblehub.js",
    "version": "1.1.0"
+  },
+  "scrollerspub": {
+   "upstreamSha256": "3bb41df216255cb5bbf3f9b171774ec5d2aa1db32d1533ea14c15d42ffc9ef7d",
+   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/scrollerspub.js",
+   "version": "1.0.0"
   },
   "seanovel": {
    "upstreamSha256": "2e2c8e1a948a21e40b84c0b06cbfd8befe829892bd235ff6874258932aac671f",
@@ -1597,9 +1632,9 @@
    "version": "1.0.1"
   },
   "sektenovel": {
-   "upstreamSha256": "2cf6da7d1ec8b6788277a8f71a00858ca859f626a5247a1bdb567cabf345972d",
+   "upstreamSha256": "8c737611ddf04271ac160e5e66b93570bcab221067941ddeb96810e6992b750e",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/indonesian/SekteNovel[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "skynovels": {
    "upstreamSha256": "14f2cb02570b7e7cb1e1bb7e09113c469e83fb0cec92e3198b087e8c068d0901",
@@ -1612,9 +1647,9 @@
    "version": "1.0.0"
   },
   "sleeptTLS": {
-   "upstreamSha256": "c6d1fac49ead5c1dbbbfae2233467570cc76cb9f9d48d1ba2e2eca5bbfde0774",
+   "upstreamSha256": "906d3f3bb25ef40db84e3d26d0bb507260c3670cfe430c462eecea151a66f959",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/SleepyTranslations[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "smakolykytl": {
    "upstreamSha256": "71e2f3e26a4a00add34297938986adad9fb82d600f314d08f84d801d00f884dd",
@@ -1622,9 +1657,9 @@
    "version": "1.0.1"
   },
   "sonicmtl": {
-   "upstreamSha256": "f52933d0f23803d8fdbf74853f8b59b0685e3f2c479f0e74217c523c7fc4a5db",
+   "upstreamSha256": "3b26cb5f2b3d25d91281f1585b3c389d6e7d2ee433f2e763944d7e200618e7c2",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/SonicMTL[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "stabbingwithasyringe": {
    "upstreamSha256": "828a5053b7356050e1710bf69816d136242736c3f9735278f14fef26e382501c",
@@ -1642,9 +1677,9 @@
    "version": "1.0.2"
   },
   "sweetescape": {
-   "upstreamSha256": "99ff137afc207a45ebdb4cdde19996924a29404c8facef6089c6fa9db0446707",
+   "upstreamSha256": "476fb43ee99e292c26c057582ccdf501a19543835c9bae1fb201d6665be62f35",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/SweetEscape[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "sylthorian": {
    "upstreamSha256": "04e3560a8a5f49de26320c2d0b77fae228ca05f88dcf5d9bfbc224b1be8e7040",
@@ -1652,9 +1687,9 @@
    "version": "1.0.1"
   },
   "systemtranslation": {
-   "upstreamSha256": "f73820eb69340689d7d4fc8f318674a9df9f773a6a6140972137166d650b117a",
+   "upstreamSha256": "02b6b68ec79a983fc8e953793658d034af436f9d5c88555daf350ce6a810d8c6",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/SystemTranslation[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "taekan": {
    "upstreamSha256": "5d83ab59ae8408e3dcde45ffaec476547b0ecdf359e7c5e4c60c78972a3b5e5e",
@@ -1662,9 +1697,9 @@
    "version": "1.0.1"
   },
   "tangerinearchive": {
-   "upstreamSha256": "90a4364afba04f20ef061874c5249851feb7b8b618841390018b6e2f3f0d38b5",
+   "upstreamSha256": "3a9a846f26787ce90854b01b6dd02e45e24faa73fd6147b37b4401af5db6830b",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/TangerineArchive[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "taptotale": {
    "upstreamSha256": "102e38c96a5fa39f9912b6f0805efb0ece9eb88ce13f7e11e3017aa97308af40",
@@ -1712,19 +1747,19 @@
    "version": "1.0.9"
   },
   "traducciones": {
-   "upstreamSha256": "a74ebd84430f502955e8cda07ffc4c364916e6c56e0c88e53c8db99b0518f896",
+   "upstreamSha256": "11734890fce4ba8e9c0e11473523fa61bf6c6a51962a959eef679eb938968f2f",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/spanish/TraduccionesAmistosas[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "translatinotaku": {
-   "upstreamSha256": "efcca87356866ad5c8ed500b9eee624c20dcb3a80c1a694702622d97bfe06794",
+   "upstreamSha256": "a2d334dd5204e1d00780439eb997c4d96622e2e2da9e85873149a5641029eefb",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/TranslatinOtaku[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "transweaver": {
-   "upstreamSha256": "5d09918eeeec25c6eec900439f5defabaa00f64d8c3c2dda1687a1ff403414a4",
+   "upstreamSha256": "a4644fa8d76b1de9de43ed994b1de714bd5ee22794446ccd68449577b665a8ef",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/TranslationWeaver[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "truyendich": {
    "upstreamSha256": "750432b78d68a8094eca14aae0ef5523c8569743a99e6fe8a966354b58adc6f7",
@@ -1752,24 +1787,24 @@
    "version": "1.2.2"
   },
   "turkcelightnovels": {
-   "upstreamSha256": "aad1520e5214e8fb3016e780f7670ba1a40a0c1a0da4d0cd70bc08ddc7c1f43b",
+   "upstreamSha256": "df3cb82f15260e7b9a12892f41e474ba08dbe88fb064631219ad4e56b9cec6c6",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/turkish/TurkceLightNovels[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "universalnovel": {
-   "upstreamSha256": "03fdea8c99431d80e11897fc719ef9e933bf123d9c42e1c4900966224d8ff6da",
+   "upstreamSha256": "18f1c46e03c26d99eea484293027473d18af186a6096149fd531af7b031e0583",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/UniversalNovel[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "vandytranslate": {
-   "upstreamSha256": "2c08a1724045c683a3fadc87c63c1a61d8500052d3e2296e5b019cbc1a308fc9",
+   "upstreamSha256": "379fc67a930ef5c83bbf1dd156fb763fbe726289d961e54adec230ea583075cf",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/VandyTranslate[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "violetlily": {
-   "upstreamSha256": "4b5dba8ec707c65cf1b69be8804cfd01fcafc9726e31690ad2a94e4d0a8dbdf6",
+   "upstreamSha256": "3bcfb4397128635b60f3ceae9036888951076ebc84121d14f88e0e7f9706a1a7",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/VioletLily[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "vynovel": {
    "upstreamSha256": "cd5aed0e6b187e3e3a8890adc8fe68ce972d48a58209abb70e8bc311ba263c8c",
@@ -1786,10 +1821,15 @@
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/french/warriorlegendtrad.js",
    "version": "1.0.5"
   },
+  "wattpad": {
+   "upstreamSha256": "cf5446adc68760315f51283cfa9472ae66c5cd01ed3acf9e1264f5984f291f8b",
+   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/indonesian/wattpad.js",
+   "version": "1.0.1"
+  },
   "wbnovel": {
-   "upstreamSha256": "b5d65f6afcd4e4a187b5dcf0d3af948ed4e71368c5408dd2eb8f41692d51029d",
+   "upstreamSha256": "26dfc1167410cc5553fc760bcbd05f8672fab09976944e0ea9f7a63b8eb55c62",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/indonesian/WBNovel[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "webfandom": {
    "upstreamSha256": "e610c775aa55baeb3e0555409a2849675a09139da3f0f50f8eb10069fe347fce",
@@ -1802,14 +1842,14 @@
    "version": "1.1.0"
   },
   "webnoveloku": {
-   "upstreamSha256": "3652fbed094ce9be94df1535a6e8ef0e86804af80d1e08d9f66cffef61c006ef",
+   "upstreamSha256": "97fd90834a272286f6db8eb8003c5dfafe1c4b13c64761bba746519afafa5e1a",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/turkish/WebNovelOku[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "webnovelover": {
-   "upstreamSha256": "2a6336eac954e62beb86dc74b2d6076a96be16896eaecb17a4b630ffe5134e82",
+   "upstreamSha256": "d2b639a94e2d50dafd509d67582d516f1320b3af691ad4ca04acd254729afd4e",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/WebNovelLover[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "webnovelworld": {
    "upstreamSha256": "6671d358f58caa69fbde447c233add28950c4a2821ce084582f7795a913076c7",
@@ -1832,9 +1872,9 @@
    "version": "1.0.0"
   },
   "whitemoonlightnovels": {
-   "upstreamSha256": "666879ece2b844c3840ea7b16dfcc691c9d01a2ad20b7cac64e2ef639215da9a",
+   "upstreamSha256": "bd34a1c42f629b63b888985d53034ebb132460165504b876b78ffcad90176eb0",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/WhiteMoonlightNovels[lightnovelwp].js",
-   "version": "1.1.13"
+   "version": "1.2.12"
   },
   "witchculttranslations": {
    "upstreamSha256": "2c27fde529c7425a184b6fd7d7e2428cb9305ef89e4c06bd136d3e03a72a2d67",
@@ -1842,19 +1882,24 @@
    "version": "1.0.0"
   },
   "wooksteahouse": {
-   "upstreamSha256": "4f60f5b369610254ecb87b84be529a671088869d8767d6926c3bfc03bb4b2b5d",
+   "upstreamSha256": "137507bb71d8df055c17141eb5d18ea70621a7e1d1bf6ab362afe475e3b1c681",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/WooksTeahouse[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "wordexcerpt": {
-   "upstreamSha256": "c870bb2538aade82b5ca8e7f7ed1375ce8d2ef141fc1150e006ec899f7033c20",
+   "upstreamSha256": "fac364dfe21a8fc4edc64a594fc3b149e1af7f6f366065093326b20aa4f1927f",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/WordExcerpt[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   },
   "wuxiacity": {
    "upstreamSha256": "04859a566a4c287195e5da0f0df1789fabfd2bc62e0ecde92646da71034cab62",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/Wuxiafox[readwn].js",
    "version": "1.0.3"
+  },
+  "wuxiaclick": {
+   "upstreamSha256": "6c0ce44d665d593d8a0d07feb6616a97a8c89872ad2b2403dd4505fcdd9fc734",
+   "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/wuxiaclick.js",
+   "version": "1.0.0"
   },
   "wuxialnscantrad": {
    "upstreamSha256": "9e2ed2bfd9e50d49c49bdb2da510d16427edafe5eba6c6d7235f2ee26d2c544e",
@@ -1922,9 +1967,9 @@
    "version": "1.0.5"
   },
   "zetroTL": {
-   "upstreamSha256": "d26aeaf92add8348f6073c1a6bab2310f6595b00243c99f3dec5763c4ff58aea",
+   "upstreamSha256": "3685506327273612cd9fd48d8a7bca5d14e0054006a4558e96e03561eda2ab4b",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/ZetroTranslation[madara].js",
-   "version": "2.4.1"
+   "version": "2.5.0"
   }
  },
  "upstream": "LNReader/lnreader-plugins"
