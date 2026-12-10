@@ -1,33 +1,33 @@
 # YDN catalog report
 
-Generated at 2026-12-10T03:00:53Z
+Generated at 2026-12-10T22:43:17Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1726 | 0 | 1726 |
-| lnreader | 0 | 385 | 385 |
+| keiyoushi | 1725 | 0 | 1725 |
+| lnreader | 0 | 394 | 394 |
 | lncrawl | 5 | 18 | 23 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 139 | 0 | 139 |
-| shosetsu | 0 | 96 | 96 |
+| felipegfa | 142 | 0 | 142 |
+| shosetsu | 0 | 94 | 94 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1882 | 499 | 2381 |
+| **all** | 1884 | 506 | 2390 |
 
 Flagged `needsReview`: 4 (see dedupe-review.md)
 
 - lncrawl generated plugins: 46
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 400
 - template crawlers skipped by the generator: 82
-- NOTE: 1726 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1725 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/8fd7a407f645a12e0f174d50da18d00e40d35f1b/index.min.json failed: HTTP Error 404: Not Found)
 
-## Skipped by de-dup (1270)
+## Skipped by de-dup (1267)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -329,7 +329,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.en.infinityscans | InfinityScans | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.inkr | INKR | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.irovedout | I Roved Out | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.en.jinmangas | Jinmangas | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.jnovel | J-Novel | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.kaizenscan | Kaizen Scan | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.kappabeast | Kappa Beast | package, source ID or site and language already covered |
@@ -591,7 +590,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.es.houseofotakus | House Of Otakus | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.es.ikigaimangas | Ikigai Mangas | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.es.ikuhentai | Ikuhentai | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.es.infrafandub | InfraFandub | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.es.inmanga | InManga | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.es.inmortalscan | Inmortal Scan | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.es.insanosscan | InsanosScan | package, source ID or site and language already covered |
@@ -929,7 +927,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.pt.astratoons | Astratoons | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.bakai | Bakai | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.blackoutcomics | Blackout Comics | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.pt.bladetoons | Bladetoons | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.borutoexplorer | Boruto Explorer | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.brasilhentai | Brasil Hentai | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.bryaoi | BR Yaoi | package, source ID or site and language already covered |
