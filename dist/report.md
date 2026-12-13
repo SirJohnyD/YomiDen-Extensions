@@ -1,12 +1,12 @@
 # YDN catalog report
 
-Generated at 2026-12-12T09:34:55Z
+Generated at 2026-12-13T04:26:32Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1730 | 0 | 1730 |
+| keiyoushi | 1732 | 0 | 1732 |
 | lnreader | 0 | 394 | 394 |
 | lncrawl | 5 | 18 | 23 |
 | littlesurvival | 3 | 0 | 3 |
@@ -16,14 +16,14 @@ Generated at 2026-12-12T09:34:55Z
 | felipegfa | 142 | 0 | 142 |
 | shosetsu | 0 | 94 | 94 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1889 | 506 | 2395 |
+| **all** | 1891 | 506 | 2397 |
 
 Flagged `needsReview`: 4 (see dedupe-review.md)
 
 - lncrawl generated plugins: 46
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 400
 - template crawlers skipped by the generator: 82
-- NOTE: 1730 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1732 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/8fd7a407f645a12e0f174d50da18d00e40d35f1b/index.min.json failed: HTTP Error 404: Not Found)
 
