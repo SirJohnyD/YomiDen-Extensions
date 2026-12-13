@@ -1,5 +1,5 @@
 {
- "commit": "8342f0eef856fad5c6d6b3fc15da1da441404898",
+ "commit": "1d6413e32c377ffed1a24701ea681b9a4eacddf3",
  "plugins": {
   "1stkissnovel": {
    "upstreamSha256": "2b8db0b70815ff26d5bafe6e1ce251c3db573e841c37cba345ca2d8761b3f0a7",
@@ -522,9 +522,9 @@
    "version": "2.5.0"
   },
   "fenrir": {
-   "upstreamSha256": "ae23e490ae3b8e049e6bb17cbf2c759539115b7e33a887d197aab3e50d6b2db4",
+   "upstreamSha256": "0d01cb1af4a6cf2af8596722d3943f929dd84b6824cf32d335c78eef08e707c9",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/fenrirrealm.js",
-   "version": "1.2.2"
+   "version": "1.2.3"
   },
   "ficbook": {
    "upstreamSha256": "36ebf38164c78488b3adcc86854a487181be813782d0cf414af4f483ffe7b1b1",
