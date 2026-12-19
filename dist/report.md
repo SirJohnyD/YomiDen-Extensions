@@ -1,13 +1,13 @@
 # YDN catalog report
 
-Generated at 2026-12-19T12:07:31Z
+Generated at 2026-12-19T17:04:35Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
 | keiyoushi | 1734 | 0 | 1734 |
-| lnreader | 0 | 394 | 394 |
+| lnreader | 0 | 389 | 389 |
 | lncrawl | 5 | 18 | 23 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
@@ -16,7 +16,7 @@ Generated at 2026-12-19T12:07:31Z
 | felipegfa | 145 | 0 | 145 |
 | shosetsu | 0 | 96 | 96 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1896 | 508 | 2404 |
+| **all** | 1896 | 503 | 2399 |
 
 Flagged `needsReview`: 4 (see dedupe-review.md)
 
