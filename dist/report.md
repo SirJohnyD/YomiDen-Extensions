@@ -1,33 +1,33 @@
 # YDN catalog report
 
-Generated at 2026-12-20T05:00:04Z
+Generated at 2026-12-20T12:16:39Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1735 | 0 | 1735 |
+| keiyoushi | 1733 | 0 | 1733 |
 | lnreader | 0 | 389 | 389 |
 | lncrawl | 5 | 18 | 23 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 145 | 0 | 145 |
+| felipegfa | 146 | 0 | 146 |
 | shosetsu | 0 | 96 | 96 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1897 | 503 | 2400 |
+| **all** | 1896 | 503 | 2399 |
 
 Flagged `needsReview`: 4 (see dedupe-review.md)
 
 - lncrawl generated plugins: 46
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 400
 - template crawlers skipped by the generator: 82
-- NOTE: 1735 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1733 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/aa1a1bb5e0f34a9f9ae72edbafedecaa87ea3484/index.min.json failed: HTTP Error 404: Not Found)
 
-## Skipped by de-dup (1264)
+## Skipped by de-dup (1263)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -79,7 +79,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.all.jjcos | JJCOS | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.joymiihub | Joymii Hub | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.junmeitu | Junmeitu | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.all.kagane | Kagane | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.kemono | Kemono | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.kiutaku | Kiutaku | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.kodokustudio | Kodoku Studio | package, source ID or site and language already covered |
