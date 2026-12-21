@@ -1,33 +1,33 @@
 # YDN catalog report
 
-Generated at 2026-12-21T05:40:28Z
+Generated at 2026-12-21T15:20:41Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1734 | 0 | 1734 |
+| keiyoushi | 1737 | 0 | 1737 |
 | lnreader | 0 | 389 | 389 |
 | lncrawl | 5 | 18 | 23 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 146 | 0 | 146 |
+| felipegfa | 145 | 0 | 145 |
 | shosetsu | 0 | 96 | 96 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1897 | 503 | 2400 |
+| **all** | 1899 | 503 | 2402 |
 
 Flagged `needsReview`: 4 (see dedupe-review.md)
 
 - lncrawl generated plugins: 46
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 400
 - template crawlers skipped by the generator: 82
-- NOTE: 1734 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1737 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/aa1a1bb5e0f34a9f9ae72edbafedecaa87ea3484/index.min.json failed: HTTP Error 404: Not Found)
 
-## Skipped by de-dup (1263)
+## Skipped by de-dup (1264)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -1227,6 +1227,7 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.zh.dongmanmanhua | Dongman Manhua | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.zh.dumanwu | Dumanwu | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.zh.eighteenmanhua | 18Manhua | package, source ID or site and language already covered |
+| felipegfa | eu.kanade.tachiyomi.extension.zh.favcomic | FavComic | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.zh.guazimanhua | Guazimanhua | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.zh.hanabimanga | HanabiManga | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.zh.hanime1 | Hanime1 | package, source ID or site and language already covered |
