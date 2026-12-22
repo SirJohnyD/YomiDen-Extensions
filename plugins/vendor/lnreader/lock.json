@@ -1,5 +1,5 @@
 {
- "commit": "488dce52b3d5aaca9cf5cc3d3e081fbb5a0cdf24",
+ "commit": "c9a7388745a165d046ca05aae4eab3abd7832399",
  "plugins": {
   "1stkissnovel": {
    "upstreamSha256": "2b8db0b70815ff26d5bafe6e1ce251c3db573e841c37cba345ca2d8761b3f0a7",
@@ -297,9 +297,9 @@
    "version": "2.5.0"
   },
   "brightnovels": {
-   "upstreamSha256": "3fe857caffe17232d428cb03d6e6c3745962636c26659886db4a5ba2cdef7b74",
+   "upstreamSha256": "32273e0dcf6febfdd87f3b1d47bb3cf0433f34809a250385ce48bc1d22466d44",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/brightnovels.js",
-   "version": "1.0.0"
+   "version": "1.1.0"
   },
   "bronstl": {
    "upstreamSha256": "28a5f3f264b972bbc546835627a455257f027f70e7de3cee388ab80e2cae57d4",
@@ -1237,9 +1237,9 @@
    "version": "1.0.3"
   },
   "novellunar": {
-   "upstreamSha256": "3586061efa89d5d8375bd8b4d28ede38704cc6effcc35bd042ce26080e10e072",
+   "upstreamSha256": "23bd6defd1d3b62ff1934f5abdf9dffb9f0d2880c39005007ea3e58de8b1981e",
    "upstreamUrl": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/novellunar.js",
-   "version": "1.1.0"
+   "version": "1.1.1"
   },
   "novelmania.com.br": {
    "upstreamSha256": "769538d6bdff7094cfdb2b32d36557cf975adbf2d6e9037ad63b339f789d5721",
