@@ -1,33 +1,33 @@
 # YDN catalog report
 
-Generated at 2026-12-22T00:35:55Z
+Generated at 2026-12-22T14:00:15Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1738 | 0 | 1738 |
+| keiyoushi | 1733 | 0 | 1733 |
 | lnreader | 0 | 389 | 389 |
 | lncrawl | 5 | 18 | 23 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 145 | 0 | 145 |
+| felipegfa | 151 | 0 | 151 |
 | shosetsu | 0 | 96 | 96 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1900 | 503 | 2403 |
+| **all** | 1901 | 503 | 2404 |
 
 Flagged `needsReview`: 4 (see dedupe-review.md)
 
 - lncrawl generated plugins: 46
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 400
 - template crawlers skipped by the generator: 82
-- NOTE: 1738 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1733 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/aa1a1bb5e0f34a9f9ae72edbafedecaa87ea3484/index.min.json failed: HTTP Error 404: Not Found)
 
-## Skipped by de-dup (1264)
+## Skipped by de-dup (1258)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -61,7 +61,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.all.ftvhunter | FTV Hunter | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.globalcomix | GlobalComix | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.grabberzone | Grabber Zone | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.all.hennojin | Hennojin | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.hentai3 | 3Hentai | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.hentaicosplay | Hentai Cosplay | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.hentaienvy | HentaiEnvy | package, source ID or site and language already covered |
@@ -314,7 +313,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.en.hentaixyuri | HentaiXYuri | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.hentara | Hentara | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.heytoon | ToonHey | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.en.hijalascans | Hijala Scans | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.hiperdex | Hiperdex | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.hiveworks | Hiveworks Comics | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.hm2d | HM2D | package, source ID or site and language already covered |
@@ -322,7 +320,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.en.hotcomics | HotComics | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.hunlightcomics | Hunlight Comics | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.hyakuro | Hyakuro Translations | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.en.imanevilgod | I'm An Evil God | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.infernalvoidscans | Hive Scans | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.infinityscans | InfinityScans | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.inkr | INKR | package, source ID or site and language already covered |
@@ -352,7 +349,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.en.luascans | Lua Scans | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.luminaretranslations | Luminare Translations | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.lunatoons | Luna Toons | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.en.lusttoon | LustToon | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.madaradex | MadaraDex | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.madarascans | Madara Scans | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.madokami | Madokami | package, source ID or site and language already covered |
@@ -414,7 +410,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.en.manhuaplus | Manhua Plus | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.manhuaplusorg | ManhuaPlus (Unoriginal) | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.manhuatop | ManhuaTop | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.en.manhuaus | ManhuaUS | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.manhwa18 | Manhwa18 | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.manhwa68 | Manhwa68 | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.manhwabuddy | ManhwaBuddy | package, source ID or site and language already covered |
@@ -528,7 +523,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.en.toonily | Toonily | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.toonilyme | Toonily.me | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.toonizy | Toonizy | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.en.toonz | Toonz | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.topmanhua | Top Manhua | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.topmanhuafan | TopManhua.fan | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.tritiniascans | TritiniaScans | package, source ID or site and language already covered |
