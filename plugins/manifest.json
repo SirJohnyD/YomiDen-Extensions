@@ -3,15 +3,15 @@
  "lncrawl": {
   "repo": "https://github.com/lncrawl/lightnovel-crawler.git",
   "branch": "dev",
-  "commit": "ce7562472f2c284b2e632ca1137d20c84b5bfe23",
-  "indexVersion": 1785764141,
+  "commit": "22912e760dd3fa503f74e44c586b2dd4235f40df",
+  "indexVersion": 1798122923,
   "crawlers": 446
  },
  "counts": {
-  "generated": 46,
-  "skipped": 82,
+  "generated": 45,
+  "skipped": 83,
   "byTemplate": {
-   "NovelFullTemplate:novel": 9,
+   "NovelFullTemplate:novel": 8,
    "WordpressMangaTemplate:comic": 10,
    "MangaStreamTemplate:novel": 11,
    "MadaraTemplate:novel": 6,
@@ -446,23 +446,6 @@
    "template": "NovelFullTemplate",
    "jsTemplate": "novelfull",
    "file": "sources/en/n/novelbin.net.py",
-   "customized": []
-  },
-  {
-   "id": "lncrawl-novelfull",
-   "name": "Novel Full",
-   "lang": "en",
-   "contentType": "novel",
-   "version": "1.0.1711433823",
-   "path": "plugins/en/lncrawl-novelfull.js",
-   "baseUrls": [
-    "http://novelfull.com/",
-    "https://novelfull.com/",
-    "https://novelfull.net/"
-   ],
-   "template": "NovelFullTemplate",
-   "jsTemplate": "novelfull",
-   "file": "sources/en/n/novelfull.py",
    "customized": []
   },
   {
@@ -961,6 +944,11 @@
    "file": "sources/en/n/novelcrush.py",
    "template": "WordpressTemplate",
    "reason": "all base urls rejected by lncrawl (Site is down)"
+  },
+  {
+   "file": "sources/en/n/novelfull.py",
+   "template": "NovelFullTemplate",
+   "reason": "custom logic: _fetch_chapter_page, select_chapter_tags"
   },
   {
    "file": "sources/en/n/novelfullplus.py",

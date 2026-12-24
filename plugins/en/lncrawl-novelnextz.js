@@ -1,4 +1,4 @@
-/* YomiDen plugin generated from lightnovel-crawler (GPL-3.0): sources/en/n/novelnextz.py @ ce7562472f2c
+/* YomiDen plugin generated from lightnovel-crawler (GPL-3.0): sources/en/n/novelnextz.py @ 22912e760dd3
  * template: NovelFullTemplate -> novelfull. Do not edit; regenerate with ydn/tools/lncrawl-gen. */
 var cheerio = require("cheerio");
 var fetchLib = require("@libs/fetch");
@@ -303,7 +303,7 @@ var CONFIG = {
   },
   "lncrawl": {
     "file": "sources/en/n/novelnextz.py",
-    "commit": "ce7562472f2c284b2e632ca1137d20c84b5bfe23",
+    "commit": "22912e760dd3fa503f74e44c586b2dd4235f40df",
     "template": "NovelFullTemplate",
     "customized": []
   }
