@@ -668,7 +668,7 @@ def dedupe(kei, lnr, lnc, overrides, rejected_domains):
     for e in sorted(lnc, key=lambda x: x["id"]):
         rej = [d for d in e["sites"] if d in rejected_domains]
         live = [d for d in e["sites"] if d not in rejected_domains]
-        if not live:
+        if not live or e["sites"][0] in rejected_domains:
             skipped.append({"origin": "lncrawl", "id": e["id"], "name": e["name"], "reason": "rejected by lncrawl: " + rejected_domains[rej[0]]})
             continue
         o = next((ov[d] for d in e["sites"] if d in ov), None)
