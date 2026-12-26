@@ -1,12 +1,12 @@
 # YDN catalog report
 
-Generated at 2026-12-26T05:53:05Z
+Generated at 2026-12-26T13:02:50Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1777 | 0 | 1777 |
+| keiyoushi | 1804 | 0 | 1804 |
 | lnreader | 0 | 389 | 389 |
 | lncrawl | 0 | 5 | 5 |
 | littlesurvival | 3 | 0 | 3 |
@@ -16,7 +16,7 @@ Generated at 2026-12-26T05:53:05Z
 | felipegfa | 152 | 0 | 152 |
 | shosetsu | 0 | 96 | 96 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1941 | 490 | 2431 |
+| **all** | 1968 | 490 | 2458 |
 
 Flagged `needsReview`: 2 (see dedupe-review.md)
 
@@ -24,7 +24,7 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 401
 - template crawlers skipped by the generator: 83
 - NOTE: lncrawl legacy index is empty; using the previously tested plugin snapshot at 22912e760dd3fa503f74e44c586b2dd4235f40df. Current upstream rejections are applied; this is not a fresh lncrawl generation.
-- NOTE: 1777 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1804 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/aa1a1bb5e0f34a9f9ae72edbafedecaa87ea3484/index.min.json failed: HTTP Error 404: Not Found)
 
@@ -140,6 +140,7 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.all.sandraandwoo | Sandra and Woo | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.saymanhwa | SayManhwa | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.seraphicdeviltry | SeraphicDeviltry | package, source ID or site and language already covered |
+| felipegfa | eu.kanade.tachiyomi.extension.all.simplycosplay | Simply Cosplay | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.simplyhentai | Simply Hentai | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.stashapp | StashApp | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.all.taddyink | Taddy INK (Webtoons) | package, source ID or site and language already covered |
@@ -276,7 +277,6 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.en.eggporncomics | Eggporncomics | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.egscomics | El Goonish Shive | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.eighteenporncomic | 18 Porn Comic | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.en.eightmuses | 8Muses | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.elanschool | Elan School | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.elftoon | Elf Toon | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.emaqi | emaqi | package, source ID or site and language already covered |
