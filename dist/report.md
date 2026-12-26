@@ -1,6 +1,6 @@
 # YDN catalog report
 
-Generated at 2026-12-26T00:26:59Z
+Generated at 2026-12-26T05:53:05Z
 
 ## Published
 
@@ -26,9 +26,7 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 - NOTE: lncrawl legacy index is empty; using the previously tested plugin snapshot at 22912e760dd3fa503f74e44c586b2dd4235f40df. Current upstream rejections are applied; this is not a fresh lncrawl generation.
 - NOTE: 1777 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
-- NOTE: kavita: using the previous snapshot (GET https://raw.githubusercontent.com/Kareadita/tach-extension/4b6fcde0ac6ab4e9e0361290dc0885de366400ec/index.min.json failed: HTTP Error 503: Backend.max_conn reached)
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/aa1a1bb5e0f34a9f9ae72edbafedecaa87ea3484/index.min.json failed: HTTP Error 404: Not Found)
-- NOTE: shosetsu-lazy: GET https://raw.githubusercontent.com/capthehacker99/ShosetLazyExtensions/master/index.json failed: HTTP Error 503: Backend.max_conn reached
 
 ## Skipped by de-dup (1274)
 
