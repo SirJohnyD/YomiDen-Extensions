@@ -218,6 +218,21 @@ function main() {
   const commit = git(['rev-parse', 'HEAD'], dir);
   const index = JSON.parse(readFileSync(join(dir, 'sources', '_index.json'), 'utf8'));
   log(`lncrawl ${branch}@${commit.slice(0, 8)}, ${Object.keys(index.crawlers).length} crawlers`);
+  // The upstream v4.14 index may intentionally contain no legacy Python crawlers.
+  // Preserve the last tested snapshot; aggregate.py still applies current rejection data.
+  if (Object.keys(index.crawlers).length === 0) {
+    if (!index.supported || Object.keys(index.supported).length !== 0 || !Object.keys(index.rejected || {}).length) {
+      throw new Error('Unexpected empty lncrawl index; refusing to replace plugins');
+    }
+    const manifest = JSON.parse(readFileSync(join(PLUGINS, 'manifest.json'), 'utf8'));
+    if (!manifest.plugins?.length || manifest.plugins.some(p => !existsSync(join(YDN, p.path)))) {
+      throw new Error('No complete previously generated plugin snapshot to preserve');
+    }
+    const warning = `lncrawl legacy index is empty at ${commit.slice(0, 8)}; retaining tested snapshot ${manifest.lncrawl.commit.slice(0, 8)} (${manifest.plugins.length} plugins). Current upstream rejections still apply during aggregation.`;
+    log(warning);
+    if (process.env.GITHUB_ACTIONS === 'true') console.log(`::warning::${warning}`);
+    return;
+  }
   const rejected = new Map();
   for (const [url, reason] of Object.entries(index.rejected || {})) rejected.set(domainOf(url), reason);
   const compiled = compileTemplates();
@@ -312,6 +327,8 @@ function main() {
     if (NATIVE_ASYNC.test(code)) throw new Error(`${id}: native async syntax in output`);
     plugins.push({ cfg, code, lang, tpl: tpl.js, entryVersion: entry.version, baseUrls: alive, rel: `${lang}/${id}.js` });
   }
+
+  if (!plugins.length) throw new Error('No supported plugins generated; refusing to replace the existing snapshot');
 
   // write output
   // YomiDen: only clear lncrawl output; vendored LNReader copies, our patches and own plugins live alongside it

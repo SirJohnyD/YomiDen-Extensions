@@ -10,6 +10,7 @@ on:
       - main
     paths:
       - 'tools/aggregate.py'
+      - 'tools/lncrawl-gen/**'
       - 'plugins/patches/**'
       - 'tests/**'
       - '.github/workflows/ydn-sync.yml'
