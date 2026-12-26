@@ -1,33 +1,36 @@
 # YDN catalog report
 
-Generated at 2026-12-24T22:54:47Z
+Generated at 2026-12-26T00:26:59Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1754 | 0 | 1754 |
+| keiyoushi | 1777 | 0 | 1777 |
 | lnreader | 0 | 389 | 389 |
-| lncrawl | 5 | 18 | 23 |
+| lncrawl | 0 | 5 | 5 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 151 | 0 | 151 |
+| felipegfa | 152 | 0 | 152 |
 | shosetsu | 0 | 96 | 96 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1922 | 503 | 2425 |
+| **all** | 1941 | 490 | 2431 |
 
-Flagged `needsReview`: 4 (see dedupe-review.md)
+Flagged `needsReview`: 2 (see dedupe-review.md)
 
 - lncrawl generated plugins: 45
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 401
 - template crawlers skipped by the generator: 83
-- NOTE: 1754 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: lncrawl legacy index is empty; using the previously tested plugin snapshot at 22912e760dd3fa503f74e44c586b2dd4235f40df. Current upstream rejections are applied; this is not a fresh lncrawl generation.
+- NOTE: 1777 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
+- NOTE: kavita: using the previous snapshot (GET https://raw.githubusercontent.com/Kareadita/tach-extension/4b6fcde0ac6ab4e9e0361290dc0885de366400ec/index.min.json failed: HTTP Error 503: Backend.max_conn reached)
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/aa1a1bb5e0f34a9f9ae72edbafedecaa87ea3484/index.min.json failed: HTTP Error 404: Not Found)
+- NOTE: shosetsu-lazy: GET https://raw.githubusercontent.com/capthehacker99/ShosetLazyExtensions/master/index.json failed: HTTP Error 503: Backend.max_conn reached
 
-## Skipped by de-dup (1257)
+## Skipped by de-dup (1274)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -488,7 +491,6 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.en.revivalscans | Revival Scans | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.rinkocomics | Rinko Comics | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.ritharscans | RitharScans | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.en.rizzcomic | Rizz Comic | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.rokaricomics | RokariComics | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.roliascan | Rolia Scan | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.rosesquadscans | Rose Squad Scans | package, source ID or site and language already covered |
@@ -1265,26 +1267,44 @@ Flagged `needsReview`: 4 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.zh.zerobyw | Zerobyw | package, source ID or site and language already covered |
 | littlesurvival | eu.kanade.tachiyomi.extension.zh.hipmh | HipManga | package, source ID or site and language already covered |
 | littlesurvival | eu.kanade.tachiyomi.extension.zh.vomicmh | VomicMHPlus | package, source ID or site and language already covered |
+| lncrawl | lncrawl-allnovel | All Novel | rejected by lncrawl: Every path redirects to novelfull.com, which this repository already serves under its own name: a search URL and a novel-list URL both land on that home page with the query dropped. Probed 2026-08-09. Nothing is lost by disabling it, and leaving it registered means two specs racing to serve one site. |
 | lncrawl | lncrawl-allnovelfull | All Novel Full | same domain as lnreader: AllNovelFull |
+| lncrawl | lncrawl-aquamanga | Aqua Manga | rejected by lncrawl: The domain now serves a random-chat site, not novels. |
 | lncrawl | lncrawl-centralnovel | Central Novel | same domain as lnreader: Central Novel |
-| lncrawl | lncrawl-coffeemanga | Coffee Manga | override skip: Dead |
+| lncrawl | lncrawl-coffeemanga | Coffee Manga | rejected by lncrawl: Redirects wholesale to bunnynovel.com, exactly as coffeemanga.ink does; both domains now land on that home page and neither serves its old catalogue. Probed 2026-08-09. bunnynovel.com is served by its own spec. |
 | lncrawl | lncrawl-dobytranslations | dobytranslations.com | same domain as lnreader: Doby Translations |
 | lncrawl | lncrawl-duskblossoms | Dusk Blossoms | same domain as lnreader: Dusk Blossoms |
+| lncrawl | lncrawl-ebotnovel | ebotnovel.com | rejected by lncrawl: Answers a Namecheap page saying the domain registration expired. |
+| lncrawl | lncrawl-freemanga | Free Manga | rejected by lncrawl: Reachable over a VPN, and the domain now serves an adult cam site rather than manga. |
 | lncrawl | lncrawl-hiraethtranslation | Hiraeth Translation | same domain as lnreader: Hiraeth Translation |
 | lncrawl | lncrawl-illusia | illusia.com.br | same domain as lnreader: Illusia |
+| lncrawl | lncrawl-jobnib | jobnib.com | rejected by lncrawl: The reader now serves a preview and locks the rest of each chapter behind an unlock step, on a new theme that nothing below matches. Checked 2026-12-24. |
 | lncrawl | lncrawl-kissmanga | Kiss Manga | same domain as keiyoushi: Kissmanga.in |
 | lncrawl | lncrawl-knoxt | knoxt.space | same domain as lnreader: KnoxT |
 | lncrawl | lncrawl-kolnovel | kolnovel.com | same domain as lnreader: Kol Novel |
-| lncrawl | lncrawl-lightnovelfr | Lightnovel Fr | same domain as lnreader: Ligh Novel FR |
+| lncrawl | lncrawl-lightnovelfr | Lightnovel Fr | rejected by lncrawl: The domain is parked and no longer serves novels. |
 | lncrawl | lncrawl-lightnovelheaven | Light Novel Heaven | same domain as lnreader: LightNovelHeaven |
 | lncrawl | lncrawl-mangaread | Manga Read | same domain as keiyoushi: MangaRead.org |
-| lncrawl | lncrawl-manhuaplus | Manhua Plus | override skip: Dead (use keiyoushi Manhua Plus) |
-| lncrawl | lncrawl-noblemtl | Noble Mtl | same domain as lnreader: NobleMTL |
+| lncrawl | lncrawl-mangarosie | Manga Rosie | rejected by lncrawl: The domain is parked: it redirects to a ww547 subdomain serving an ad keyword directory, with no manga on it. Confirmed over a datacenter VPN. |
+| lncrawl | lncrawl-mangatx | Manga Tx | rejected by lncrawl: Answers a JWT challenge, and behind it a Skenzo parking page. |
+| lncrawl | lncrawl-manhuaplus | Manhua Plus | rejected by lncrawl: Answers with a suspended or expired page. |
+| lncrawl | lncrawl-noblemtl | Noble Mtl | rejected by lncrawl: The domain now serves a script romanization tool, not novels. |
+| lncrawl | lncrawl-novel-bin | Novel Bin | rejected by lncrawl: The domain is parked: every address answers `This domain is for sale` with HTTP 200. Checked 2026-12-24. |
+| lncrawl | lncrawl-novelbin.net | Novelbin Net | rejected by lncrawl: Answers a JWT challenge, and behind it a parking lander with no links. |
+| lncrawl | lncrawl-novelhard | Novel Hard | rejected by lncrawl: Answers a JWT challenge, and behind it a parking network page. |
+| lncrawl | lncrawl-novelnextz | novelnextz.com | rejected by lncrawl: Answers the same JWT challenge as a cluster of parked domains; the host throttles hard enough that what is behind it could not be read. |
+| lncrawl | lncrawl-novlove | novlove.com | rejected by lncrawl: The site says it moved elsewhere. |
+| lncrawl | lncrawl-pandamanga | Panda Mangaxyz | rejected by lncrawl: Answers a 1 KB doorway page reading 'Click here to enter'. |
+| lncrawl | lncrawl-pianmanga | Pian Manga | rejected by lncrawl: Answers a 1 KB doorway page reading 'Click here to enter'. |
+| lncrawl | lncrawl-readmtl | readmtl.com | rejected by lncrawl: The server behind the site does not answer, from two different networks. Checked 2026-12-25. |
 | lncrawl | lncrawl-readnovelfull | Read Novel Full | same domain as lnreader: ReadNovelFull |
+| lncrawl | lncrawl-readwebnovels | Read Web Novels | rejected by lncrawl: Answers the same JWT challenge as a cluster of parked domains; the host throttles hard enough that what is behind it could not be read. |
 | lncrawl | lncrawl-toonily | toonily.com | same domain as keiyoushi: Toonily |
 | lncrawl | lncrawl-translatinotaku | Translatin Otaku | same domain as lnreader: TranslatinOtaku |
+| lncrawl | lncrawl-vipnovel | Vip Novel | rejected by lncrawl: The site blocks automated visitors outright, a browser on a home connection included. Checked 2026-12-25. |
 | lncrawl | lncrawl-wbnovel | WB Novel | same domain as lnreader: WBNovel |
-| lncrawl | lncrawl-webnovelover | Web Nove Lover | same domain as lnreader: WebNovelLover |
+| lncrawl | lncrawl-webnovelover | Web Nove Lover | rejected by lncrawl: The server behind the site does not answer, from two different networks. Checked 2026-12-25. |
+| lncrawl | lncrawl-webnoveltranslations | Web Novel Translations | rejected by lncrawl: Moved to wntl.net, where the novels have new addresses. The old ones lead to its front page. |
 | lncrawl | lncrawl-wuxiaworldsite | Wuxia World Site | same domain as lnreader: WuxiaWorld.Site |
 | lncrawl | lncrawl-zetrotranslation | Zetro Translation | same domain as lnreader: Zetro Translation |
 | lnreader | noveldex-comics | NovelDex Comics | same domain as keiyoushi: NovelDex |

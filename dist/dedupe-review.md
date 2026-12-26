@@ -6,6 +6,4 @@ They are NOT skipped (`needsReview: true`). Decide each in `overrides.json`: `ke
 | plugin | its domain | looks like | their domain |
 |---|---|---|---|
 | Fuyu Novel (`lncrawl-fuyunovel`) | fuyu-novel.my.id | OssanTL (lnreader) | ossantl.my.id |
-| Novel Bin (`lncrawl-novel-bin`) | novel-bin.com | Novel Bin (lnreader) | novelbin.xyz |
 | Novel Bin Net (`lncrawl-novel-bin.net`) | novel-bin.net | Novel Bin (lnreader) | novelbin.xyz |
-| Novelbin Net (`lncrawl-novelbin.net`) | novelbin.net | Novel Bin (lnreader) | novelbin.xyz |
