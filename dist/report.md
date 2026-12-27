@@ -1,22 +1,22 @@
 # YDN catalog report
 
-Generated at 2026-12-27T05:45:06Z
+Generated at 2026-12-27T13:16:48Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1808 | 0 | 1808 |
+| keiyoushi | 1834 | 0 | 1834 |
 | lnreader | 0 | 391 | 391 |
 | lncrawl | 0 | 5 | 5 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 153 | 0 | 153 |
+| felipegfa | 151 | 0 | 151 |
 | shosetsu | 0 | 96 | 96 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1973 | 492 | 2465 |
+| **all** | 1997 | 492 | 2489 |
 
 Flagged `needsReview`: 2 (see dedupe-review.md)
 
@@ -24,11 +24,11 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 401
 - template crawlers skipped by the generator: 83
 - NOTE: lncrawl legacy index is empty; using the previously tested plugin snapshot at 22912e760dd3fa503f74e44c586b2dd4235f40df. Current upstream rejections are applied; this is not a fresh lncrawl generation.
-- NOTE: 1808 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1834 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/aa1a1bb5e0f34a9f9ae72edbafedecaa87ea3484/index.min.json failed: HTTP Error 404: Not Found)
 
-## Skipped by de-dup (1273)
+## Skipped by de-dup (1275)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -687,6 +687,7 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.fr.solarisscans | Solaris Scans | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.fr.sushiscan | Sushi-Scan | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.fr.toonfr | Toon FR | package, source ID or site and language already covered |
+| felipegfa | eu.kanade.tachiyomi.extension.fr.twatt | Twatt | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.Luvyaa | Luvyaa | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.aarlas | Aarlas | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.id.ainzscansid | Ainz Scans ID | package, source ID or site and language already covered |
@@ -908,6 +909,7 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.ko.toon11 | 11toon | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.ko.toonkor | Toonkor | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.ko.wolfdotcom | Wolf.com | package, source ID or site and language already covered |
+| felipegfa | eu.kanade.tachiyomi.extension.pt.acervoeremita | AcervoEremita | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.acervohentai | Acervo Hentai | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.amuy | Amuy | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.pt.animexnovel | AnimeXNovel | package, source ID or site and language already covered |
