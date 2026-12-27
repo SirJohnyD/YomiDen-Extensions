@@ -1,22 +1,22 @@
 # YDN catalog report
 
-Generated at 2026-12-26T21:50:03Z
+Generated at 2026-12-27T05:45:06Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1804 | 0 | 1804 |
+| keiyoushi | 1808 | 0 | 1808 |
 | lnreader | 0 | 391 | 391 |
 | lncrawl | 0 | 5 | 5 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 152 | 0 | 152 |
+| felipegfa | 153 | 0 | 153 |
 | shosetsu | 0 | 96 | 96 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1968 | 492 | 2460 |
+| **all** | 1973 | 492 | 2465 |
 
 Flagged `needsReview`: 2 (see dedupe-review.md)
 
@@ -24,11 +24,11 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 401
 - template crawlers skipped by the generator: 83
 - NOTE: lncrawl legacy index is empty; using the previously tested plugin snapshot at 22912e760dd3fa503f74e44c586b2dd4235f40df. Current upstream rejections are applied; this is not a fresh lncrawl generation.
-- NOTE: 1804 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1808 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/aa1a1bb5e0f34a9f9ae72edbafedecaa87ea3484/index.min.json failed: HTTP Error 404: Not Found)
 
-## Skipped by de-dup (1274)
+## Skipped by de-dup (1273)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -1152,7 +1152,6 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.vi.cuutruyenmoe | CuuTruyen (unoriginal) | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.vi.damconuong | DamCoNuong | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.vi.daomeoden | DaoMeoDen | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.vi.dilib | Dilib | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.vi.doctruyen3q | DocTruyen3Q | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.vi.doctruyen5s | DocTruyen5s | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.vi.dualeotruyen | Dua Leo Truyen | package, source ID or site and language already covered |
