@@ -1,22 +1,22 @@
 # YDN catalog report
 
-Generated at 2026-12-27T22:17:50Z
+Generated at 2026-12-28T06:32:55Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
 | keiyoushi | 1834 | 0 | 1834 |
-| lnreader | 0 | 388 | 388 |
-| lncrawl | 0 | 6 | 6 |
+| lnreader | 0 | 393 | 393 |
+| lncrawl | 0 | 5 | 5 |
 | littlesurvival | 3 | 0 | 3 |
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
 | felipegfa | 151 | 0 | 151 |
-| shosetsu | 0 | 97 | 97 |
+| shosetsu | 0 | 96 | 96 |
 | paperback | 1 | 0 | 1 |
-| **all** | 1997 | 491 | 2488 |
+| **all** | 1997 | 494 | 2491 |
 
 Flagged `needsReview`: 2 (see dedupe-review.md)
 
@@ -26,10 +26,9 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 - NOTE: lncrawl legacy index is empty; using the previously tested plugin snapshot at 22912e760dd3fa503f74e44c586b2dd4235f40df. Current upstream rejections are applied; this is not a fresh lncrawl generation.
 - NOTE: 1834 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
-- NOTE: LNReader plugins that failed to download and were left out: mknov, lncrawler, novelhall, novelringan.com, centralnovel
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/aa1a1bb5e0f34a9f9ae72edbafedecaa87ea3484/index.min.json failed: HTTP Error 404: Not Found)
 
-## Skipped by de-dup (1274)
+## Skipped by de-dup (1275)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -1270,6 +1269,7 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 | lncrawl | lncrawl-allnovel | All Novel | rejected by lncrawl: Every path redirects to novelfull.com, which this repository already serves under its own name: a search URL and a novel-list URL both land on that home page with the query dropped. Probed 2026-08-09. Nothing is lost by disabling it, and leaving it registered means two specs racing to serve one site. |
 | lncrawl | lncrawl-allnovelfull | All Novel Full | same domain as lnreader: AllNovelFull |
 | lncrawl | lncrawl-aquamanga | Aqua Manga | rejected by lncrawl: The domain now serves a random-chat site, not novels. |
+| lncrawl | lncrawl-centralnovel | Central Novel | same domain as lnreader: Central Novel |
 | lncrawl | lncrawl-coffeemanga | Coffee Manga | rejected by lncrawl: Redirects wholesale to bunnynovel.com, exactly as coffeemanga.ink does; both domains now land on that home page and neither serves its old catalogue. Probed 2026-08-09. bunnynovel.com is served by its own spec. |
 | lncrawl | lncrawl-dobytranslations | dobytranslations.com | same domain as lnreader: Doby Translations |
 | lncrawl | lncrawl-duskblossoms | Dusk Blossoms | same domain as lnreader: Dusk Blossoms |
