@@ -1,12 +1,12 @@
 # YDN catalog report
 
-Generated at 2026-12-31T06:21:19Z
+Generated at 2026-12-31T19:50:57Z
 
 ## Published
 
 | origin | comic | novel | total |
 |---|---|---|---|
-| keiyoushi | 1840 | 0 | 1840 |
+| keiyoushi | 1842 | 0 | 1842 |
 | lnreader | 0 | 394 | 394 |
 | lncrawl | 0 | 5 | 5 |
 | littlesurvival | 3 | 0 | 3 |
@@ -16,7 +16,7 @@ Generated at 2026-12-31T06:21:19Z
 | felipegfa | 151 | 0 | 151 |
 | shosetsu | 0 | 96 | 96 |
 | paperback | 1 | 0 | 1 |
-| **all** | 2003 | 495 | 2498 |
+| **all** | 2005 | 495 | 2500 |
 
 Flagged `needsReview`: 2 (see dedupe-review.md)
 
@@ -24,7 +24,7 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 - lncrawl crawlers not ported (legacy/custom/dead/other templates): 401
 - template crawlers skipped by the generator: 83
 - NOTE: lncrawl legacy index is empty; using the previously tested plugin snapshot at 22912e760dd3fa503f74e44c586b2dd4235f40df. Current upstream rejections are applied; this is not a fresh lncrawl generation.
-- NOTE: 1840 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
+- NOTE: 1842 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/aa1a1bb5e0f34a9f9ae72edbafedecaa87ea3484/index.min.json failed: HTTP Error 404: Not Found)
 
