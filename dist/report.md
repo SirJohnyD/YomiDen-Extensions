@@ -1,6 +1,6 @@
 # YDN catalog report
 
-Generated at 2027-01-01T06:54:50Z
+Generated at 2027-01-01T19:52:43Z
 
 ## Published
 
@@ -27,6 +27,7 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 - NOTE: 1842 keiyoushi APK(s) had an unverified release-assets checksum (sha256 = null; signer verification remains)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/aa1a1bb5e0f34a9f9ae72edbafedecaa87ea3484/index.min.json failed: HTTP Error 404: Not Found)
+- NOTE: shosetsu-universe: GET https://gitlab.com/shosetsuorg/extensions/-/raw/dev/index.json failed: HTTP Error 429: Too Many Requests
 
 ## Skipped by de-dup (1275)
 
