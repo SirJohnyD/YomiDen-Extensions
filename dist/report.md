@@ -1,6 +1,6 @@
 # YDN catalog report
 
-Generated at 2027-01-02T06:14:24Z
+Generated at 2027-01-02T13:48:37Z
 
 ## Published
 
@@ -13,10 +13,10 @@ Generated at 2027-01-02T06:14:24Z
 | kavita | 1 | 0 | 1 |
 | suwayomi | 1 | 0 | 1 |
 | cursed-manga | 6 | 0 | 6 |
-| felipegfa | 151 | 0 | 151 |
+| felipegfa | 152 | 0 | 152 |
 | shosetsu | 0 | 96 | 96 |
 | paperback | 1 | 0 | 1 |
-| **all** | 2005 | 495 | 2500 |
+| **all** | 2006 | 495 | 2501 |
 
 Flagged `needsReview`: 2 (see dedupe-review.md)
 
@@ -28,7 +28,7 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 - NOTE: 1 patched LNReader plugin(s) changed upstream, see patch-review.md
 - NOTE: suwayomi: using the previous snapshot (GET https://raw.githubusercontent.com/Suwayomi/tachiyomi-extension/aa1a1bb5e0f34a9f9ae72edbafedecaa87ea3484/index.min.json failed: HTTP Error 404: Not Found)
 
-## Skipped by de-dup (1275)
+## Skipped by de-dup (1274)
 
 | origin | id | name | reason |
 |---|---|---|---|
@@ -253,7 +253,6 @@ Flagged `needsReview`: 2 (see dedupe-review.md)
 | felipegfa | eu.kanade.tachiyomi.extension.en.cmanhua | CManhua | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.cocomic | Cocomic | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.collectedcurios | Collected Curios | package, source ID or site and language already covered |
-| felipegfa | eu.kanade.tachiyomi.extension.en.colorizedmangas | Colorized Mangas | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.comicasura | Comic Asura | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.comichubfree | ComicHubFree | package, source ID or site and language already covered |
 | felipegfa | eu.kanade.tachiyomi.extension.en.comicland | ComicLand | package, source ID or site and language already covered |
